@@ -4,37 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "2b78d489d56e2740",
+        "id": "8267c49e13b7b146",
         "type": "tabs",
         "children": [
           {
-            "id": "83de445f45c967fd",
+            "id": "4d8bb88fd85b5557",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_templates/modelo-prompt.md",
+                "file": "3_criminal_juri/Análise Preliminar Pronúncia.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "modelo-prompt"
-            }
-          }
-        ]
-      },
-      {
-        "id": "8a96771f91f2f729",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "552791ea7a7c3539",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Visualização em gráfico"
+              "title": "Análise Preliminar Pronúncia"
             }
           }
         ]
@@ -110,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Bem-vindo.md",
+                "file": "3_criminal_juri/Análise Preliminar Pronúncia.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -120,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Links inversos para Bem-vindo"
+              "title": "Links inversos para Análise Preliminar Pronúncia"
             }
           },
           {
@@ -200,14 +184,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "83de445f45c967fd",
+  "active": "4d8bb88fd85b5557",
   "lastOpenFiles": [
+    "3_criminal_juri/Pronúncia.md",
+    "3_criminal_juri/Análise Preliminar Pronúncia.md",
+    "3_criminal_juri/Assistente Jurídico Juri.md",
+    "3_criminal_juri/Decisão Art. 423, CPP (Juri).md",
+    "3_criminal_juri/Sentença Juri.md",
+    "3_criminal_juri/Sentença Juri - com crimes conexos.md",
     "5_civel_sentenca/Relatório.md",
-    "5_civel_sentenca/Fundamentação.md",
-    "5_civel_sentenca/Fundamentação + Dispositivo.md",
     "5_civel_sentenca/Fundamentação + Dispositivo RESP CIVIL .md",
+    "5_civel_sentenca/Fundamentação + Dispositivo.md",
+    "5_civel_sentenca/Fundamentação.md",
     "5_civel_sentenca/Dispositivo.md",
     "5_civel_sentenca/Analise Preliminar Sentença Cível.md",
+    "1_criminal_sentenca/Análise Preliminar (Determinação do Mérito Penal).md",
+    "_templates/modelo-prompt.md",
     "2_criminal_decisoes/Citação por edital.md",
     "2_criminal_decisoes/Arquivamento.md",
     "1_criminal_sentenca/Relatório.md",
@@ -220,16 +212,8 @@
     "1_criminal_sentenca/Fundamentação (Absolutória).md",
     "1_criminal_sentenca/Dosimetria.md",
     "1_criminal_sentenca/Disposições Finais.md",
-    "1_criminal_sentenca/Análise Preliminar (Determinação do Mérito Penal).md",
-    "prompts_judiciais/README.md",
-    "prompts_judiciais/Bem-vindo.md",
     "prompts_judiciais/7_engenharia_prompt",
     "prompts_judiciais/6_assessores",
-    "prompts_judiciais/5_civel_sentenca/Relatório.md",
-    "prompts_judiciais/5_civel_sentenca/Fundamentação.md",
-    "prompts_judiciais/5_civel_sentenca/Fundamentação + Dispositivo.md",
-    "prompts_judiciais/5_civel_sentenca/Fundamentação + Dispositivo RESP CIVIL .md",
-    "prompts_judiciais/5_civel_sentenca/Dispositivo.md",
     "prompts_judiciais/5_civel_sentenca",
     "prompts_judiciais/4_civel_decisoes",
     "prompts_judiciais/3_criminal_juri",
