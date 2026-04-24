@@ -1,0 +1,237 @@
+{
+  "main": {
+    "id": "666aec834646618f",
+    "type": "split",
+    "children": [
+      {
+        "id": "2b78d489d56e2740",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "83de445f45c967fd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "_templates/modelo-prompt.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "modelo-prompt"
+            }
+          }
+        ]
+      },
+      {
+        "id": "8a96771f91f2f729",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "552791ea7a7c3539",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ec7a814f477433b6",
+    "type": "split",
+    "children": [
+      {
+        "id": "7b45ea1eaeea23b7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "40c805b02f1a7c45",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "e01fb74126d9cc13",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "d49bc34ce2778026",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "87e20c752833e3ed",
+    "type": "split",
+    "children": [
+      {
+        "id": "8ae3e539b7289324",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "447e3474ebadd247",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Bem-vindo.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para Bem-vindo"
+            }
+          },
+          {
+            "id": "52c9616defbf7ce5",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Bem-vindo.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para Bem-vindo"
+            }
+          },
+          {
+            "id": "01715638cb533989",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "332a561c117f78e7",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "da9b8452cf46b965",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Bem-vindo.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Bem-vindo"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "40c805b02f1a7c45",
+  "lastOpenFiles": [
+    "prompts_judiciais/README.md",
+    "prompts_judiciais/Bem-vindo.md",
+    "prompts_judiciais/7_engenharia_prompt",
+    "prompts_judiciais/6_assessores",
+    "prompts_judiciais/5_civel_sentenca/Relatório.md",
+    "prompts_judiciais/5_civel_sentenca/Fundamentação.md",
+    "prompts_judiciais/5_civel_sentenca/Fundamentação + Dispositivo.md",
+    "prompts_judiciais/5_civel_sentenca/Fundamentação + Dispositivo RESP CIVIL .md",
+    "prompts_judiciais/5_civel_sentenca/Dispositivo.md",
+    "prompts_judiciais/5_civel_sentenca/Analise Preliminar Sentença Cível.md",
+    "prompts_judiciais/5_civel_sentenca",
+    "prompts_judiciais/4_civel_decisoes",
+    "prompts_judiciais/3_criminal_juri",
+    "prompts_judiciais/2_criminal_decisoes/Citação por edital.md",
+    "prompts_judiciais/2_criminal_decisoes/Arquivamento.md",
+    "prompts_judiciais/2_criminal_decisoes",
+    "prompts_judiciais/1_criminal_sentenca/Relatório.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo LMP.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo LEI DE DROGAS.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo GERAL.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo CRIMES SEXUAIS.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo CRIMES PATRIMONIAIS.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo CRIMES DE TRÂNSITO.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação (Absolutória).md",
+    "prompts_judiciais/1_criminal_sentenca/Dosimetria.md",
+    "prompts_judiciais/1_criminal_sentenca/Disposições Finais.md",
+    "prompts_judiciais/1_criminal_sentenca/Análise Preliminar (Determinação do Mérito Penal).md",
+    "prompts_judiciais/1_criminal_sentenca",
+    "prompts_judiciais",
+    "README.md",
+    "Bem-vindo.md"
+  ]
+}
