@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "8_assessores_gerais/Revisor Jurídico PRO.md",
+                "file": "6_assessores_civel/Transcrição - Versão enxuta (CÍVEL).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Revisor Jurídico PRO"
+              "title": "Transcrição - Versão enxuta (CÍVEL)"
             }
           }
         ],
@@ -104,7 +104,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 1103.5
+    "width": 696.5
   },
   "right": {
     "id": "87e20c752833e3ed",
@@ -120,7 +120,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "8_assessores_gerais/Revisor Jurídico PRO.md",
+                "file": "6_assessores_civel/Transcrição - Versão enxuta (CÍVEL).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -130,7 +130,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Links inversos para Revisor Jurídico PRO"
+              "title": "Links inversos para Transcrição - Versão enxuta (CÍVEL)"
             }
           },
           {
@@ -211,35 +211,35 @@
       "notebook-navigator:Notebook Navigator": false
     }
   },
-  "active": "5cad108e47acfb10",
+  "active": "92decfc9cbf4c999",
   "lastOpenFiles": [
-    "8_assessores_gerais/CBCA.md",
-    "8_assessores_gerais/Revisor Jurídico PRO.md",
-    "8_assessores_gerais/Escrita humanizada.md",
-    "8_assessores_gerais/Assistente de Pautamento.md",
-    "8_assessores_gerais/Perguntas.md",
-    "7_assessores_criminal/Transcrição -  Versão completa (CRIMINAL).md",
-    "7_assessores_criminal/Transcrição - Versão enxuta (CRIMINAL).md",
-    "7_assessores_criminal/Adv do Diabo CRIMINAL.md",
-    "7_assessores_criminal/Informações em HC.md",
-    "7_assessores_criminal/Assistente Pautamento Audiências CRIMINAL.md",
-    "7_assessores_criminal/Roteiro Audiências (Criminal e Execução Penal).md",
-    "6_assessores_civel/Adv do Diabo CÍVEL.md",
-    "6_assessores_civel/Sem título.md",
-    "6_assessores_civel/Sem título 2.md",
+    "6_assessores_civel/Transcrição - Versão completa (CÍVEL).md",
+    "6_assessores_civel/Roteiro Audiências (Cível).md",
+    "6_assessores_civel/Inicio de Prova Material (Previdenciário).md",
     "6_assessores_civel/Assistente Pautamento Audiências CÍVEL.md",
     "6_assessores_civel/Análise Inventário.md",
-    "6_assessores_civel/Roteiro Audiências (Cível).md",
     "6_assessores_civel/Análise BPC.md",
-    "6_assessores_civel/Inicio de Prova Material (Previdenciário).md",
-    "6_assessores_civel/Transcrição - Versão completa (CÍVEL).md",
-    "6_assessores_civel/Transcrição - Versão enxuta (CÍVEL).md",
-    "prompts_judiciais/9_engenharia_prompt/Anti Prompt Injection.md",
-    "prompts_judiciais/9_engenharia_prompt/Diretriz de Processamento.md",
+    "6_assessores_civel/Adv do Diabo CÍVEL.md",
+    "4_civel_decisoes/Tutela Provisória Saude.md",
+    "4_civel_decisoes/Tutela Provisória.md",
+    "4_civel_decisoes/Saneamento e Organização - art. 357, CPC.md",
+    "4_civel_decisoes/Relatório para Decisão.md",
+    "4_civel_decisoes/Prescrição Intercorrente.md",
+    "4_civel_decisoes/Execução Fiscal - Resolução CNJ nº 547-2024.md",
+    "4_civel_decisoes/Embargos de Declaração.md",
+    "4_civel_decisoes/Despachos e Decisões Simples.md",
+    "4_civel_decisoes/Art. 17, §10-C, da LIA.md",
+    "4_civel_decisoes/Análise Inicial.md",
+    "4_civel_decisoes/Alimentos.md",
+    "5_civel_sentenca/Fundamentação + Dispositivo RESP CIVIL .md",
+    "5_civel_sentenca/Fundamentação + Dispositivo.md",
+    "5_civel_sentenca/Fundamentação.md",
+    "5_civel_sentenca/Dispositivo.md",
+    "5_civel_sentenca/Analise Preliminar Sentença Cível.md",
+    "3_criminal_juri/Análise Preliminar Pronúncia.md",
+    "2_criminal_decisoes/Suspensão Processo e Prazo Prescricional - art. 366, CPP.md",
+    "2_criminal_decisoes/Revisão PP - Art. 316, p.u., CPP.md",
     "prompts_judiciais/8_assessores_gerais",
-    "prompts_judiciais/9_engenharia_prompt/PROMPT MESTRE.md",
-    "prompts_judiciais/9_engenharia_prompt/Módulo Imparcialidade.md",
-    "prompts_judiciais/9_engenharia_prompt/Mecanismo de implementação do Módulo de Imparcialidade.md",
     "prompts_judiciais/9_engenharia_prompt",
     "8_assessores_gerais",
     "7_assessores_criminal",
