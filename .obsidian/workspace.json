@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "1_criminal_sentenca/Fundamentação + Dispositivo LEI DE DROGAS.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Fundamentação + Dispositivo LEI DE DROGAS"
+            }
+          },
+          {
+            "id": "92decfc9cbf4c999",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "5_civel_sentenca/Relatório.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Relatório"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -89,7 +104,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 755.5
+    "width": 1103.5
   },
   "right": {
     "id": "87e20c752833e3ed",
@@ -105,7 +120,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "5_civel_sentenca/Relatório.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +130,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Links inversos para README"
+              "title": "Links inversos para Relatório"
             }
           },
           {
@@ -198,32 +213,32 @@
   },
   "active": "5cad108e47acfb10",
   "lastOpenFiles": [
-    "Bem-vindo.md",
+    "4_civel_decisoes/Execução Fiscal - Resolução CNJ nº 547-2024.md",
+    "3_criminal_juri/Pronúncia.md",
+    "2_criminal_decisoes/Denúncia MULTIPLOS RÉUS.md",
+    "1_criminal_sentenca/Relatório.md",
+    "1_criminal_sentenca/Análise Preliminar (Determinação do Mérito Penal).md",
+    "1_criminal_sentenca/Disposições Finais.md",
+    "prompts_judiciais/1_criminal_sentenca/Análise Preliminar (Determinação do Mérito Penal) 1.md",
+    "prompts_judiciais/1_criminal_sentenca/Relatório 1.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo LMP 1.md",
+    "1_criminal_sentenca/Fundamentação + Dispositivo LMP.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo LEI DE DROGAS 1.md",
+    "1_criminal_sentenca/Fundamentação + Dispositivo LEI DE DROGAS.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo GERAL 1.md",
+    "1_criminal_sentenca/Fundamentação + Dispositivo GERAL.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo CRIMES SEXUAIS 1.md",
+    "1_criminal_sentenca/Fundamentação + Dispositivo CRIMES SEXUAIS.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo CRIMES PATRIMONIAIS 1.md",
+    "1_criminal_sentenca/Fundamentação + Dispositivo CRIMES PATRIMONIAIS.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo CRIMES DE TRÂNSITO 1.md",
+    "1_criminal_sentenca/Fundamentação + Dispositivo CRIMES DE TRÂNSITO.md",
+    "prompts_judiciais/1_criminal_sentenca/Fundamentação (Absolutória) 1.md",
+    "1_criminal_sentenca/Fundamentação (Absolutória).md",
+    "prompts_judiciais/1_criminal_sentenca/Dosimetria 1.md",
+    "1_criminal_sentenca/Dosimetria.md",
+    "prompts_judiciais/1_criminal_sentenca/Disposições Finais 1.md",
     "README.md",
-    "prompts_judiciais/1_criminal_sentenca/Relatório.md",
-    "prompts_judiciais/5_civel_sentenca/Fundamentação + Dispositivo RESP CIVIL .md",
-    "prompts_judiciais/4_civel_decisoes/Execução Fiscal - Resolução CNJ nº 547-2024.md",
-    "prompts_judiciais/3_criminal_juri/Assistente Jurídico Juri.md",
-    "prompts_judiciais/2_criminal_decisoes/Denúncia MULTIPLOS RÉUS.md",
-    "prompts_judiciais/4_civel_decisoes/Prescrição Intercorrente.md",
-    "prompts_judiciais/4_civel_decisoes/Relatório para Decisão.md",
-    "prompts_judiciais/4_civel_decisoes/Despachos e Decisões Simples.md",
-    "prompts_judiciais/4_civel_decisoes/Embargos de Declaração.md",
-    "prompts_judiciais/4_civel_decisoes/Análise Inicial.md",
-    "prompts_judiciais/4_civel_decisoes/Saneamento e Organização - art. 357, CPC.md",
-    "prompts_judiciais/4_civel_decisoes/Tutela Provisória.md",
-    "prompts_judiciais/4_civel_decisoes/Art. 17, §10-C, da LIA.md",
-    "prompts_judiciais/4_civel_decisoes/Tutela Provisória Saude.md",
-    "prompts_judiciais/4_civel_decisoes/Alimentos.md",
-    "prompts_judiciais/3_criminal_juri/Pronúncia.md",
-    "prompts_judiciais/2_criminal_decisoes/Decisões e Despachos Simples.md",
-    "prompts_judiciais/2_criminal_decisoes/Defesa Prévia (Drogas).md",
-    "prompts_judiciais/2_criminal_decisoes/Benefício Execução Penal.md",
-    "prompts_judiciais/2_criminal_decisoes/Interceptação.md",
-    "prompts_judiciais/2_criminal_decisoes/Embargos de Declaração.md",
-    "prompts_judiciais/2_criminal_decisoes/Indulto.md",
-    "prompts_judiciais/2_criminal_decisoes/Revisão PP - Art. 316, p.u., CPP.md",
-    "prompts_judiciais/2_criminal_decisoes/Suspensão Processo e Prazo Prescricional - art. 366, CPP.md",
     "prompts_judiciais/7_engenharia_prompt",
     "prompts_judiciais/6_assessores",
     "prompts_judiciais/5_civel_sentenca",
