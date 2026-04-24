@@ -451,7 +451,15 @@
   "folderColors": {},
   "folderBackgroundColors": {},
   "folderSortOverrides": {
-    "prompts_judiciais/1_criminal_sentenca": "filename-asc"
+    "1_criminal_sentenca": "filename-asc",
+    "2_criminal_decisoes": "filename-asc",
+    "3_criminal_juri": "filename-asc",
+    "4_civel_decisoes": "filename-asc",
+    "5_civel_sentenca": "filename-asc",
+    "6_assessores_civel": "filename-asc",
+    "7_assessores_criminal": "filename-asc",
+    "8_assessores_gerais": "filename-asc",
+    "9_engenharia_prompt": "filename-asc"
   },
   "folderTreeSortOverrides": {},
   "folderAppearances": {},

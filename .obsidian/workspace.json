@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "5_civel_sentenca/Relatório.md",
+                "file": "8_assessores_gerais/Revisor Jurídico PRO.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Relatório"
+              "title": "Revisor Jurídico PRO"
             }
           }
         ],
@@ -120,7 +120,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "5_civel_sentenca/Relatório.md",
+                "file": "8_assessores_gerais/Revisor Jurídico PRO.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -130,7 +130,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Links inversos para Relatório"
+              "title": "Links inversos para Revisor Jurídico PRO"
             }
           },
           {
@@ -213,39 +213,41 @@
   },
   "active": "5cad108e47acfb10",
   "lastOpenFiles": [
-    "4_civel_decisoes/Execução Fiscal - Resolução CNJ nº 547-2024.md",
-    "3_criminal_juri/Pronúncia.md",
-    "2_criminal_decisoes/Denúncia MULTIPLOS RÉUS.md",
-    "1_criminal_sentenca/Relatório.md",
-    "1_criminal_sentenca/Análise Preliminar (Determinação do Mérito Penal).md",
-    "1_criminal_sentenca/Disposições Finais.md",
-    "prompts_judiciais/1_criminal_sentenca/Análise Preliminar (Determinação do Mérito Penal) 1.md",
-    "prompts_judiciais/1_criminal_sentenca/Relatório 1.md",
-    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo LMP 1.md",
-    "1_criminal_sentenca/Fundamentação + Dispositivo LMP.md",
-    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo LEI DE DROGAS 1.md",
-    "1_criminal_sentenca/Fundamentação + Dispositivo LEI DE DROGAS.md",
-    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo GERAL 1.md",
-    "1_criminal_sentenca/Fundamentação + Dispositivo GERAL.md",
-    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo CRIMES SEXUAIS 1.md",
-    "1_criminal_sentenca/Fundamentação + Dispositivo CRIMES SEXUAIS.md",
-    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo CRIMES PATRIMONIAIS 1.md",
-    "1_criminal_sentenca/Fundamentação + Dispositivo CRIMES PATRIMONIAIS.md",
-    "prompts_judiciais/1_criminal_sentenca/Fundamentação + Dispositivo CRIMES DE TRÂNSITO 1.md",
-    "1_criminal_sentenca/Fundamentação + Dispositivo CRIMES DE TRÂNSITO.md",
-    "prompts_judiciais/1_criminal_sentenca/Fundamentação (Absolutória) 1.md",
-    "1_criminal_sentenca/Fundamentação (Absolutória).md",
-    "prompts_judiciais/1_criminal_sentenca/Dosimetria 1.md",
-    "1_criminal_sentenca/Dosimetria.md",
-    "prompts_judiciais/1_criminal_sentenca/Disposições Finais 1.md",
-    "README.md",
-    "prompts_judiciais/7_engenharia_prompt",
-    "prompts_judiciais/6_assessores",
+    "8_assessores_gerais/CBCA.md",
+    "8_assessores_gerais/Revisor Jurídico PRO.md",
+    "8_assessores_gerais/Escrita humanizada.md",
+    "8_assessores_gerais/Assistente de Pautamento.md",
+    "8_assessores_gerais/Perguntas.md",
+    "7_assessores_criminal/Transcrição -  Versão completa (CRIMINAL).md",
+    "7_assessores_criminal/Transcrição - Versão enxuta (CRIMINAL).md",
+    "7_assessores_criminal/Adv do Diabo CRIMINAL.md",
+    "7_assessores_criminal/Informações em HC.md",
+    "7_assessores_criminal/Assistente Pautamento Audiências CRIMINAL.md",
+    "7_assessores_criminal/Roteiro Audiências (Criminal e Execução Penal).md",
+    "6_assessores_civel/Adv do Diabo CÍVEL.md",
+    "6_assessores_civel/Sem título.md",
+    "6_assessores_civel/Sem título 2.md",
+    "6_assessores_civel/Assistente Pautamento Audiências CÍVEL.md",
+    "6_assessores_civel/Análise Inventário.md",
+    "6_assessores_civel/Roteiro Audiências (Cível).md",
+    "6_assessores_civel/Análise BPC.md",
+    "6_assessores_civel/Inicio de Prova Material (Previdenciário).md",
+    "6_assessores_civel/Transcrição - Versão completa (CÍVEL).md",
+    "6_assessores_civel/Transcrição - Versão enxuta (CÍVEL).md",
+    "prompts_judiciais/9_engenharia_prompt/Anti Prompt Injection.md",
+    "prompts_judiciais/9_engenharia_prompt/Diretriz de Processamento.md",
+    "prompts_judiciais/8_assessores_gerais",
+    "prompts_judiciais/9_engenharia_prompt/PROMPT MESTRE.md",
+    "prompts_judiciais/9_engenharia_prompt/Módulo Imparcialidade.md",
+    "prompts_judiciais/9_engenharia_prompt/Mecanismo de implementação do Módulo de Imparcialidade.md",
+    "prompts_judiciais/9_engenharia_prompt",
+    "8_assessores_gerais",
+    "7_assessores_criminal",
+    "prompts_judiciais/7_assessores_criminal",
+    "prompts_judiciais/6_assessores_civel",
     "prompts_judiciais/5_civel_sentenca",
     "prompts_judiciais/4_civel_decisoes",
     "prompts_judiciais/3_criminal_juri",
-    "prompts_judiciais/2_criminal_decisoes",
-    "prompts_judiciais/1_criminal_sentenca",
-    "prompts_judiciais"
+    "prompts_judiciais/2_criminal_decisoes"
   ]
 }
