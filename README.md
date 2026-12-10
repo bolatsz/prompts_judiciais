@@ -111,6 +111,7 @@ Repositório de prompts para uso com IA na atividade jurisdicional de primeiro g
 | Prompt | Para que serve |
 | :--- | :--- |
 | Informações em HC | Redige as informações da autoridade apontada como coatora em habeas corpus, com relato neutro. |
+| Transcrição e Decisão (CRIMINAL) | Converte a transcrição de audiência criminal em decisão formal, fiel ao que foi decidido oralmente. |
 
 ## 9_engenharia_prompt — Módulos e análise
 
