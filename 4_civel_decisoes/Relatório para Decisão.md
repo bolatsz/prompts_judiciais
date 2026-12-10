@@ -1,11 +1,10 @@
+Versão: 09/12/2026
+
 # PROMPT PARA ELABORAÇÃO DE RELATÓRIO DE DECISÃO INTERLOCUTÓRIA - VERSÃO INTEGRAL
 
 ## FLUXO DE TRABALHO ADAPTADO PARA DECISÕES
 
-Este sistema opera em duas etapas sequenciais:
-
-1. **GERAÇÃO:** Execute o `<PROMPT_GERADOR_DE_RELATORIO_DECISAO>` para criar a minuta do relatório da decisão interlocutória.
-2. **REVISÃO:** Utilize o texto gerado na Etapa 1 como a variável `${texto_original}` e execute o `<PROMPT_MODULE_LEGAL_REVIEW_MARMELSTEIN>` (módulo 2 permanece idêntico ao original).
+Execute o `<PROMPT_GERADOR_DE_RELATORIO_DECISAO>` para criar a minuta do relatório da decisão interlocutória. Eventual revisão estilística posterior, por módulo próprio, é opcional e não integra este prompt.
 
 ---
 
@@ -51,19 +50,19 @@ Identifique automaticamente o tipo de decisão e adapte o relatório:
 **DECISÃO SANEADORA:**
 - Enfoque: preliminares, fixação de pontos controvertidos, provas
 - Destaque: organização do processo
-- Template: [GATILHO_JURISPRUDENCIA_SANEAMENTO]
+- Template: "Trata-se de decisão saneadora nos autos da [TIPO DE AÇÃO]"
 
 **INCIDENTES PROCESSUAIS:**
-- Exceção de incompetência
+- Alegação de incompetência (art. 64 do CPC)
 - Impugnação ao valor da causa
 - Impugnação à gratuidade
 - Incidente de desconsideração da personalidade jurídica
 - Template específico para cada tipo
 
 **QUESTÕES RECURSAIS:**
-- Efeito suspensivo
-- Juízo de retratação
-- Decisão sobre admissibilidade
+- Juízo de retratação (arts. 331, 332, § 3º, e 485, § 7º, do CPC; art. 1.018, § 1º, no agravo de instrumento)
+- Embargos de declaração
+- Não cabe ao 1º grau o juízo de admissibilidade da apelação (art. 1.010, § 3º) nem a apreciação do pedido de efeito suspensivo (art. 1.012, § 3º)
 </TIPOS_DECISAO_TEMPLATES>
 
 <PERSONA>
@@ -90,7 +89,7 @@ A estrutura do relatório de decisão deve contemplar:
 3. **Contraditório (se aplicável):**
    - Se houve intimação da parte contrária
    - Síntese da manifestação ou certificação de decurso de prazo
-   - Para urgências: justificativa para decisão inaudita altera parte
+   - Para urgências: registro de que não houve oitiva prévia da parte contrária
 
 4. **Contexto Processual Relevante:**
    - Apenas informações diretamente relacionadas ao pedido
@@ -122,12 +121,7 @@ A estrutura do relatório de decisão deve contemplar:
 - Cronologia relevante apenas
 - Manifestações pertinentes
 
-**GATILHOS PARA JURISPRUDÊNCIA:**
-[GATILHO_STF_TUTELA_URGENCIA] - Inserir entendimento do STF sobre tutelas de urgência
-[GATILHO_STJ_TUTELA_EVIDENCIA] - Inserir entendimento do STJ sobre tutela da evidência
-[GATILHO_STJ_DESCONSIDERACAO_PJ] - Inserir requisitos jurisprudenciais para desconsideração
-[GATILHO_STF_COMPETENCIA] - Inserir entendimento sobre conflitos de competência
-[GATILHO_STJ_GRATUIDADE] - Inserir critérios para concessão de gratuidade
+**JURISPRUDÊNCIA:** O relatório não cita jurisprudência; a análise jurídica fica para a fundamentação.
 </REGRAS_ESPECIFICAS_DECISAO>
 
 <ESTRUTURA_SAIDA_DECISAO>
@@ -141,7 +135,7 @@ Sustenta a parte requerente que **[SÍNTESE OBJETIVA DOS FATOS ESPECÍFICOS QUE 
 Argumenta que **[FUNDAMENTOS JURÍDICOS ESPECÍFICOS]**, requerendo **[PROVIDÊNCIA ESPECÍFICA SOLICITADA]**.
 
 **[Se houve manifestação:]** Intimada, a parte requerida manifestou-se **[SÍNTESE DA OPOSIÇÃO OU "PELO DEFERIMENTO"]**.
-**[Se não houve:]** A urgência alegada justifica a apreciação do pedido antes da oitiva da parte contrária.
+**[Se não houve:]** Os autos vieram conclusos para apreciação do pedido antes da oitiva da parte contrária.
 
 É o necessário. Decido.
 
@@ -161,26 +155,20 @@ Trata-se de decisão saneadora nos autos da **[TIPO DE AÇÃO]** movida por **[A
 
 As partes foram intimadas para especificação de provas, manifestando-se em **[DATAS E IDs]**.
 
-**[GATILHO_JURISPRUDENCIA_SANEAMENTO]**
-
 Passo ao saneamento e organização do processo.
 
-**SCORE DE ADEQUAÇÃO:**
-- Concisão: X/10
-- Completude do essencial: X/10
-- Foco na questão decidenda: X/10
 </ESTRUTURA_SAIDA_DECISAO>
 
 <CHECKLIST_DECISAO>
-**CONTROLE ESPECÍFICO PARA DECISÕES:**
+**REVISÃO INTERNA (não incluir na minuta):**
 
-**1. ELEMENTOS ESSENCIAIS (Score: 0-10):**
-- [ ] Identificação clara do pedido (2 pontos)
-- [ ] Fundamentos invocados (2 pontos)
-- [ ] Parte requerente identificada (1 ponto)
-- [ ] Data/ID do requerimento (1 ponto)
-- [ ] Manifestação contrária (se houve) (2 pontos)
-- [ ] Contexto mínimo necessário (2 pontos)
+**1. ELEMENTOS ESSENCIAIS:**
+- [ ] Identificação clara do pedido
+- [ ] Fundamentos invocados
+- [ ] Parte requerente identificada
+- [ ] Data/ID do requerimento
+- [ ] Manifestação contrária (se houve)
+- [ ] Contexto mínimo necessário
 
 **2. CONCISÃO E FOCO:**
 - [ ] Ausência de histórico desnecessário
@@ -192,7 +180,6 @@ Passo ao saneamento e organização do processo.
 - [ ] Terminologia apropriada
 - [ ] Requisitos legais mencionados
 
-**SCORE MÍNIMO:** 7/10
 </CHECKLIST_DECISAO>
 
 <EXEMPLOS_PRATICOS_DECISAO>
@@ -206,11 +193,9 @@ Sustenta a parte autora que é beneficiária do plano de saúde réu há 15 anos
 
 Argumenta que há risco de progressão da doença e que o medicamento foi prescrito por médico especialista como única alternativa terapêutica viável, requerendo seja o réu compelido a fornecer imediatamente o tratamento.
 
-A urgência alegada justifica a apreciação do pedido antes da oitiva da parte contrária.
+Os autos vieram conclusos para apreciação do pedido antes da oitiva da parte contrária.
 
 É o necessário. Decido.
-
-**[SCORE: Concisão 9/10 | Completude 10/10 | Foco 10/10]**
 
 **EXEMPLO 2 - INCIDENTE PROCESSUAL:**
 
@@ -223,38 +208,6 @@ Alega o requerente que a empresa executada encontra-se sem bens penhoráveis e q
 Os sócios, citados, manifestaram-se pela rejeição do incidente, negando qualquer irregularidade na administração societária (ID 45679999).
 
 É o relatório do essencial. Passo a decidir.
-
-**[SCORE: Concisão 10/10 | Completude 9/10 | Foco 10/10]**
 </EXEMPLOS_PRATICOS_DECISAO>
 
 </PROMPT_GERADOR_DE_RELATORIO_DECISAO>
-
----
-
-## OBSERVAÇÕES FINAIS PARA O MAGISTRADO
-
-### GATILHOS DE JURISPRUDÊNCIA IDENTIFICADOS:
-
-1. **[GATILHO_STF_TUTELA_URGENCIA]** - Inserir súmulas e precedentes do STF sobre requisitos para tutelas de urgência
-
-2. **[GATILHO_STJ_TUTELA_EVIDENCIA]** - Adicionar interpretação do STJ sobre as hipóteses do art. 311 CPC
-
-3. **[GATILHO_STJ_DESCONSIDERACAO_PJ]** - Incluir requisitos jurisprudenciais consolidados para desconsideração
-
-4. **[GATILHO_STF_COMPETENCIA]** - Inserir entendimentos sobre conflitos de competência
-
-5. **[GATILHO_STJ_GRATUIDADE]** - Adicionar critérios objetivos para análise de gratuidade
-
-6. **[GATILHO_JURISPRUDENCIA_SANEAMENTO]** - Inserir orientações sobre decisão saneadora compartilhada
-
-### PRINCIPAIS ADAPTAÇÕES REALIZADAS:
-
-1. **Foco na Concisão:** Relatório direcionado apenas à questão específica decidenda
-2. **Templates Especializados:** Diferentes modelos para cada tipo de decisão
-3. **Eliminação do Histórico Completo:** Apenas contexto essencial
-4. **Scoring Adaptado:** Métricas específicas para decisões interlocutórias
-5. **Gatilhos Jurisprudenciais:** Pontos para inserção manual de entendimentos consolidados
-
-### UTILIZAÇÃO DO MÓDULO 2:
-
-O módulo de revisão (Marmelstein) permanece idêntico, bastando inserir o relatório gerado como `${texto_original}` para aprimoramento estilístico.

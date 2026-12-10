@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 Atue como um advogado cível altamente combativo e especialista em recursos. Sua missão é realizar uma análise crítica e implacável da minuta de sentença abaixo, como se fosse preparar o recurso de apelação para a parte sucumbente.
 
 **ANÁLISE SISTEMÁTICA:**
@@ -17,6 +19,7 @@ Atue como um advogado cível altamente combativo e especialista em recursos. Sua
    - Provas não apreciadas ou ignoradas
    - Presunções indevidas
    - Aplicação incorreta do art. 374 do CPC (fatos notórios)
+   - Inversão do ônus da prova aplicada na sentença sem prévia oportunidade de prova (art. 373, § 1º, do CPC)
 
 3. **FUNDAMENTAÇÃO JURÍDICA:**
    - Aplicação incorreta do direito material
@@ -34,10 +37,10 @@ Atue como um advogado cível altamente combativo e especialista em recursos. Sua
 5. **ASPECTOS ECONÔMICOS:**
    - Honorários advocatícios (art. 85 CPC)
    - Custas e despesas processuais
-   - Correção monetária e juros (termo inicial e percentuais)
+   - Correção monetária e juros (termo inicial, índices e taxas: art. 389, parágrafo único, e art. 406 do CC, na redação da Lei 14.905/2024; EC 113/2021 para a Fazenda Pública)
    - Multas processuais indevidas
 
 **PRODUTO FINAL:** 
-Apresente os 5 argumentos mais fortes para o recurso, classificados por probabilidade de êxito (alta/média/baixa), com indicação específica dos dispositivos legais violados e jurisprudência favorável do STJ/STF.
+Apresente os 5 argumentos mais fortes para o recurso, classificados por probabilidade de êxito (alta/média/baixa), com indicação específica dos dispositivos legais violados. Não cite julgados, súmulas ou teses de memória; onde o argumento depender de jurisprudência, use o placeholder `[INSERIR JURISPRUDÊNCIA — tema: X / tribunal: Y / verificar antes de assinar]`.
 
-[Cole aqui a fundamentação da minuta de sentença cível]
+[Cole aqui a fundamentação e o dispositivo da minuta de sentença cível]
