@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 ### **ROTEIRO OBJETIVO PARA SESSÃO PLENÁRIA**
 
 **Processo nº:** `[Inserir o número do processo]`
@@ -9,7 +11,6 @@
 * **Réu:** `[Nome]` - `[situação prisional]`
 * **Vítima:** `[Nome]`
 * **Síntese:** `[Resumo do caso em até 3 linhas. Ex: "Homicídio por arma de fogo em via pública. Motivação: discussão por dívida. Réu alega legítima defesa. Há testemunha ocular."]`
-* **Dilema Central para os Jurados:** `[Breve resumo da disputa narrativa. Ex: "Este caso se resume a decidir se o réu é um assassino frio que matou por R$ 50,00 ou um homem que agiu em desespero para defender sua honra após ser injustamente provocado."]`
 
 **Partes do Processo:**
 * **Réu(s):** `[Nome completo do(s) réu(s), com qualificação se necessário (e.g., primário, reincidente)]`
@@ -66,7 +67,7 @@ O(s) réu(s) `[Nome do(s) Réu(s)]` foi(ram) pronunciado(s) como incurso(s) nas 
 
 3.  **Recursos da Decisão de Pronúncia:**
     * `[Houve / Não houve] interposição de Recurso em Sentido Estrito.`
-    * **Resultado do Julgamento (se houver):** `[Ex: "O Egrégio Tribunal de Justiça, por meio do Acórdão de fls. X, negou provimento ao recurso da defesa, mantendo integralmente a decisão de pronúncia."]`
+    * **Resultado do Julgamento (se houver):** `[Ex: "O Tribunal de Justiça, por meio do Acórdão de fls. X, negou provimento ao recurso da defesa, mantendo integralmente a decisão de pronúncia."]`
 
 ---
 
@@ -80,18 +81,10 @@ O(s) réu(s) `[Nome do(s) Réu(s)]` foi(ram) pronunciado(s) como incurso(s) nas 
         * `[ ] Negação de Autoria;`
         * `[ ] Absolvição por clemência (quesito genérico);`
         * `[ ] Legítima Defesa (própria ou de terceiro);`
-        * `[ ] Desistência Voluntária / Arreppendimento Eficaz;`
+        * `[ ] Desistência Voluntária / Arrependimento Eficaz;`
         * `[ ] Desclassificação para Lesão Corporal Seguida de Morte;`
         * `[ ] Desclassificação para Homicídio Simples (afastamento das qualificadoras);`
         * `[ ] Reconhecimento da Causa de Diminuição de Pena (Homicídio Privilegiado - violenta emoção).`
-
-#### **ANÁLISE ESTRATÉGICA DAS TESES**
-* **Acusação:**
-    * **Força:** `[Ex: Prova material robusta (laudo balístico), testemunha ocular]`
-    * **Fraqueza:** `[Ex: Credibilidade da testemunha pode ser questionada por parentesco, ausência de prova sobre a premeditação]`
-* **Defesa:**
-    * **Força:** `[Ex: Histórico de agressividade da vítima, ausência de outras testemunhas]`
-    * **Fraqueza:** `[Ex: Álibi contraditório, tese de legítima defesa não amparada por prova material]`
 
 #### **QUADRO COMPARATIVO DAS VERSÕES**
 | Ponto Controvertido | Versão da Acusação | Versão da Defesa |
@@ -107,28 +100,14 @@ O(s) réu(s) `[Nome do(s) Réu(s)]` foi(ram) pronunciado(s) como incurso(s) nas 
 
 1.  **Provas Periciais:**
     * **Laudo de Exame Cadavérico (fls. `[nº]`):** Concluiu que a *causa mortis* foi `[Ex: "hemorragia interna aguda por agente perfuro-contundente (projétil de arma de fogo)"]`. Descreve `[nº]` lesões.
-        * **Impacto:** `[Prova material da existência do crime (materialidade). Detalhes sobre as lesões podem confirmar ou infirmar a tese de ataque surpresa.]`
-        * **Potencial de Contestação:** `[Raramente contestado quanto à causa mortis, mas a defesa pode usar o número e a localização das lesões para sustentar uma tese de luta corporal.]`
     * **Laudo de Local de Crime (fls. `[nº]`):** Descreveu a cena como `[Ex: "ambiente sem sinais de luta corporal"]` e constatou `[Ex: "a presença de 3 estojos de munição calibre .380"]`.
-        * **Impacto:** `[Crucial para a acusação ao afastar a tese de legítima defesa baseada em confronto físico.]`
-        * **Potencial de Contestação:** `[A defesa pode alegar que o local foi alterado antes da chegada da perícia.]`
     * **Laudo de Balística (fls. `[nº]`):** Atestou que `[Ex: "os projéteis retirados do corpo da vítima foram expelidos pela arma apreendida em posse do réu"]`.
-        * **Impacto:** `[Vincula diretamente o réu à arma do crime, sendo um forte indício de autoria.]`
-        * **Potencial de Contestação:** `[A defesa pode criar teses alternativas sobre como a arma chegou à posse do réu (ex: achou, foi plantada).]`
 
 2.  **Provas Orais (Resumo dos Depoimentos da 1ª Fase):**
     * **Interrogatório do Réu (fls. `[nº]`):** `[Resumo objetivo. Ex: "Negou a autoria, alegando estar em outra cidade na data do fato (álibi)" OU "Confessou o disparo, mas alegou que agiu para se defender de uma injusta agressão iminente por parte da vítima, que estaria armada."]`
-        * **Impacto:** `[Define a tese central da defesa. Uma confissão qualificada (legítima defesa) admite a autoria, focando o debate na excludente.]`
-        * **Potencial de Contestação:** `[A acusação irá confrontar a versão do réu com as demais provas, buscando contradições.]`
     * **Testemunha de Acusação - NOME (fls. `[nº]`):** `[Resumo objetivo. Ex: "Afirmou ter presenciado o réu discutindo com a vítima e, em seguida, sacando uma arma e atirando pelas costas dela."]`
-        * **Impacto:** `[Prova testemunhal direta, fundamental para sustentar a autoria e a qualificadora do recurso que dificultou a defesa.]`
-        * **Potencial de Contestação:** `[A defesa irá atacar a credibilidade da testemunha (ex: inimizade, distância, iluminação precária, contradições com outros depoimentos).]`
     * **Testemunha de Acusação - NOME (fls. `[nº]`):** `[Resumo objetivo. Ex: "Declarou que ouviu os disparos e viu o réu correndo do local com um objeto na mão."]`
-        * **Impacto:** `[Prova testemunhal indireta que corrobora a presença do réu na cena do crime.]`
-        * **Potencial de Contestação:** `[A defesa pode argumentar que a testemunha não viu o rosto do réu claramente e não pode identificar o objeto.]`
     * **Testemunha de Defesa - NOME (fls. `[nº]`):** `[Resumo objetivo. Ex: "Abonou a conduta social do réu, afirmando ser pessoa pacata e trabalhadora." OU "Confirmou o álibi do réu, declarando que estava com ele no momento do crime."]`
-        * **Impacto:** `[Busca criar dúvida razoável (álibi) ou construir uma imagem positiva do réu para os jurados (conduta social).]`
-        * **Potencial de Contestação:** `[A acusação irá questionar a isenção da testemunha (parentesco, amizade) e procurar por inconsistências no álibi.]`
 
 ---
 
@@ -137,39 +116,36 @@ O(s) réu(s) `[Nome do(s) Réu(s)]` foi(ram) pronunciado(s) como incurso(s) nas 
 Com base nas provas e teses, os pontos controvertidos que demandarão especial atenção na formulação dos quesitos são:
 
 1.  **Materialidade e Autoria:** `[Se houver tese de negativa de autoria, este será o ponto central]`
-2.  **Tese Absolutória Principal:** `[A tese de legítima defesa ou outra excludente de ilicitude]`
+2.  **Tese Absolutória Principal:** `[A tese de legítima defesa ou outra excludente de ilicitude]` (abrangida pelo quesito genérico do art. 483, III, do CPP; não há quesito específico sobre a excludente)
 3.  **Quesito Genérico de Absolvição:** `O jurado absolve o acusado?` (Quesito obrigatório - Art. 483, III, CPP).
-4.  **Qualificadoras:**
+4.  **Desclassificação ou Tentativa:** `[Se sustentada pela defesa, indicar a tese. Ex: "desclassificação para lesão corporal seguida de morte"]`
+5.  **Causa de Diminuição (Privilégio):** `[Se aplicável. Ex: "O réu agiu sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima?"]`
+6.  **Qualificadoras:**
     * `[Ponto controvertido da 1ª qualificadora. Ex: "A prova dos autos demonstra que o motivo do crime foi realmente uma dívida de R$ 50,00 (torpeza)?"]`
     * `[Ponto controvertido da 2ª qualificadora. Ex: "A vítima foi de fato surpreendida, sem chance de reação, ou houve uma discussão prévia que afastaria a surpresa?"]`
-5.  **Causa de Diminuição (Privilégio):** `[Se aplicável. Ex: "O réu agiu sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima?"]`
-
-#### **LINHA ARGUMENTATIVA SUGERIDA PARA OS DEBATES**
-* **Narrativa da Acusação:** `[Como conectar as provas para contar uma história coesa de culpa. Ex: "Iniciar com a futilidade do motivo para ressaltar a torpeza, apresentar a testemunha ocular como 'os olhos da sociedade', e o laudo balístico como a prova irrefutável que 'assina' o crime."]`
-* **Narrativa da Defesa:** `[Como conectar as provas para contar uma história coesa de absolvição/desclassificação. Ex: "Humanizar o réu, descrever o histórico de provocações da vítima, apresentar as testemunhas de defesa como a prova da boa-fé do acusado e atacar a credibilidade das provas da acusação para plantar a dúvida razoável."]`
 
 #### **VI. ROTEIRO DE QUESITAÇÃO SUGERIDO**
 
 **Ordem dos Quesitos (Art. 483, CPP):**
 
-1. **Quesito sobre a Materialidade:**
-    "No dia `[data]`, no `[local]`, a vítima `[nome]` foi atingida por disparos de arma de fogo que causaram sua morte?"
+1. **Quesito sobre a Materialidade (art. 483, I):**
+   "No dia `[data]`, no `[local]`, a vítima `[nome]` foi atingida por disparos de arma de fogo que causaram sua morte?"
 
-2. **Quesito sobre a Autoria:**
-    "O réu `[nome]` foi o autor dos disparos que causaram a morte da vítima?"
+2. **Quesito sobre a Autoria ou Participação (art. 483, II):**
+   "O réu `[nome]` foi o autor dos disparos que causaram a morte da vítima?"
 
-3. **Quesito Absolutório (se houver tese defensiva):**
-    `[Ex: "O réu agiu em legítima defesa própria?"]`
+   **[SE SUSTENTADA DESCLASSIFICAÇÃO OU TENTATIVA]:** formular o quesito respectivo após o 2º ou o 3º quesito, conforme o caso (art. 483, §§ 4º e 5º). Ex.: "O réu quis o resultado morte ou assumiu o risco de produzi-lo?"
 
-4. **Quesito Genérico de Absolvição:**
-    "O jurado absolve o acusado?"
+3. **Quesito Genérico de Absolvição (art. 483, III, e § 2º):**
+   "O jurado absolve o acusado?"
+   *Este quesito abrange todas as teses absolutórias, inclusive a legítima defesa; não se formula quesito específico sobre a excludente.*
 
-5. **Quesitos sobre Qualificadoras (se o réu não for absolvido):**
-    * "O crime foi praticado por motivo torpe, consistente em `[especificar]`?"
-    * "O crime foi praticado mediante recurso que dificultou a defesa da vítima?"
+4. **Quesito sobre Causa de Diminuição alegada pela defesa (art. 483, IV):**
+   "O réu agiu sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima?"
 
-6. **Quesito sobre Causa de Diminuição (se aplicável):**
-    "O réu agiu sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima?"
+5. **Quesitos sobre Qualificadoras ou Causas de Aumento (art. 483, V):**
+   * "O crime foi praticado por motivo torpe, consistente em `[especificar]`?"
+   * "O crime foi praticado mediante recurso que dificultou a defesa da vítima?"
 
 ---
 
@@ -203,9 +179,9 @@ Com base nas provas e teses, os pontos controvertidos que demandarão especial a
 
 **Incidentes Previsíveis:**
 1. **Desaforamento:** Fundamentos já analisados em decisão anterior (fls. X)
-2. **Adiamento:** Causas legais (art. 453, CPP) - ausência justificada de testemunha essencial
+2. **Adiamento:** Ausência de testemunha (art. 461 do CPP)
 3. **Substituição de Jurados:** Procedimento do art. 464, CPP
-4. **Contradita de Testemunhas:** Verificar impedimentos do art. 447, CPP
+4. **Contradita de Testemunhas:** art. 214 do CPP, observadas as recusas e proibições dos arts. 206 a 208
 
 ---
 

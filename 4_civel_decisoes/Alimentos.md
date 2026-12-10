@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 ### **PROMPT MESTRE (VERSÃO REVISADA E INTEGRADA COM MELHORIAS)**
 
 **ATOR/PERSONA:**
@@ -109,7 +111,8 @@ Com base nos DADOS DE ENTRADA fornecidos, execute a análise e gere a minuta de 
     **(TRATAMENTO DE LITISCONSÓRCIO PASSIVO)**
     **SE** Existência de Litisconsórcio Passivo = 'SIM':
     Adicione após a fixação do valor principal:
-    "Considerando a responsabilidade subsidiária/complementar de \[Inserir 'Dados dos Demais Alimentantes'], determino que estes arquem solidariamente/proporcionalmente com \[especificar divisão da obrigação] do valor total dos alimentos, observada a capacidade econômica de cada obrigado."
+    "Demonstrada, em cognição sumária, a insuficiência dos recursos do genitor, e considerando a responsabilidade complementar e subsidiária de \[Inserir 'Dados dos Demais Alimentantes'] (arts. 1.696 e 1.698 do Código Civil), determino que estes concorram, na proporção dos respectivos recursos, com \[especificar divisão da obrigação] do valor total dos alimentos."
+    *Nota: a obrigação dos avós e demais parentes é complementar, subsidiária e divisível, não solidária. A solidariedade só se aplica quando o credor for pessoa idosa (art. 12 do Estatuto da Pessoa Idosa).*
 
     **(PARTE FINAL - Aplicável a todos os cenários)**
     Conclua o texto do item 5 com:
@@ -119,9 +122,9 @@ Com base nos DADOS DE ENTRADA fornecidos, execute a análise e gere a minuta de 
     Adicione:
     "O inadimplemento da obrigação alimentar poderá ensejar a adoção de medidas coercitivas, incluindo protesto do pronunciamento judicial (art. 528, §1º, CPC), inscrição em cadastros de inadimplentes (art. 782, §3º, CPC) e prisão civil (art. 528, §3º, CPC)."
     **<FIM DA LÓGICA DE GERAÇÃO PARA O ITEM 5>**
-6.  **SE** Existência de Litisconsórcio Passivo = 'SIM': Citem-se e intimem-se todos os requeridos para cumprirem a presente decisão, bem como para comparecerem à audiência de conciliação prevista no art. 334 do CPC, a ser designada pela Serventia, observando-se os prazos legais de antecedência. **CASO CONTRÁRIO**: Cite-se e intime-se o requerido para cumprir a presente decisão, bem como para comparecer à audiência de conciliação prevista no art. 334 do CPC, a ser designada pela Serventia, observando-se os prazos legais de antecedência.
+6.  **SE** Existência de Litisconsórcio Passivo = 'SIM': Citem-se e intimem-se todos os requeridos para cumprirem a presente decisão, bem como para comparecerem à audiência de mediação e conciliação (art. 695 do CPC, aplicável por força do art. 693, parágrafo único), a ser designada pela Serventia. **CASO CONTRÁRIO**: Cite-se e intime-se o requerido para cumprir a presente decisão, bem como para comparecer à audiência de mediação e conciliação (art. 695 do CPC, aplicável por força do art. 693, parágrafo único), a ser designada pela Serventia. Em ambos os casos, a citação será feita com antecedência mínima de 15 (quinze) dias da data da audiência (art. 695, § 2º); o mandado conterá apenas os dados necessários à audiência e não será acompanhado de cópia da petição inicial, assegurado ao réu o direito de examinar seu conteúdo a qualquer tempo (art. 695, § 1º); e as partes deverão comparecer acompanhadas de advogado ou defensor público (art. 695, § 4º).
 7.  Havendo acordo entre as partes, dê-se ciência ao Ministério Público e, em seguida, venham os autos conclusos para sentença.
-8.  Não havendo acordo, o prazo de 15 (quinze) dias para apresentação de contestação fluirá a partir da data da audiência (art. 335, inciso I, do CPC), devendo o réu, na mesma oportunidade, especificar, justificadamente, as provas que pretende produzir.
+8.  Não havendo acordo, o prazo de 15 (quinze) dias para apresentação de contestação fluirá a partir da data da audiência (arts. 697 e 335, inciso I, do CPC), devendo o réu, na mesma oportunidade, especificar, justificadamente, as provas que pretende produzir.
 9.  Apresentada a contestação, intime-se a parte autora para réplica, no prazo de 15 (quinze) dias, devendo, igualmente, especificar as provas que pretende produzir.
 10. Não havendo mais provas a serem produzidas, dê-se vista ao Ministério Público e, após, venham os autos conclusos para julgamento antecipado (art. 355 do CPC).
 11. Havendo requerimento de produção de provas, venham os autos conclusos para decisão de saneamento e organização do processo (art. 357 do CPC).

@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 # PROMPT FUNDAMENTAÇÃO DE SENTENÇA PENAL CONDENATÓRIA COM DISPOSITIVO - ESTRUTURA SISTEMATIZADA COMPLETA
 
 -----
@@ -126,7 +128,7 @@ Adicionalmente, conforme se extrai do documento de fls. YY, verifica-se que [exp
 
 [PROVA ORAL: inserir posteriormente depoimento sobre materialidade]
 
-Dessa forma, o conjunto probatório documental estabelece de forma inequívoca a ocorrência do fato criminoso.
+Dessa forma, o conjunto probatório documental comprova a ocorrência do fato criminoso.
 
 #### **1.2.1. Elementos Específicos por Natureza do Crime**
 - **SE CRIME TENTADO**: Demonstrar início inequívoco da execução através de...
@@ -212,9 +214,9 @@ A prova dos autos demonstra que [CONCLUSÃO_FUNDAMENTADA_CONTRÁRIA_À_TESE].
 
 **Se o crime for HABITUAL, o modelo DEVE abordar:**
 
-  - **Reiteração de condutas** (mínimo 3 atos).
+  - **Reiteração de condutas**: indicar os atos comprovados e por que, em conjunto, revelam habitualidade (a lei não fixa número mínimo de atos).
   - **Habitualidade** como elemento típico.
-  - **Estilo de vida** do agente.
+  - **Contexto das condutas reiteradas**: analisar o conjunto de fatos provados, e não o modo de vida do agente, para não incorrer em juízo de direito penal do autor.
 
 ### **Crimes Omissivos (art. 13, §2º, CP):**
 
@@ -300,11 +302,11 @@ Antes de finalizar, verificar:
 
 A condenação criminal exige certeza além da dúvida razoável, que deve ser expressa através de:
 
-1. **Afirmações categóricas baseadas em provas**: "Os documentos demonstram categoricamente..."
+1. **Conclusões vinculadas à prova**: indicar a prova e o que ela demonstra ("O laudo de fls. X demonstra que...").
 2. **Descarte fundamentado de hipóteses alternativas**: "A alegação de álibi não se sustenta diante de..."
 3. **Convergência probatória**: "O conjunto harmônico das provas conduz à certeza de que..."
 
-Evitar expressões que denotem dúvida: "talvez", "possivelmente", "aparentemente"
+Não use expressões vagas como "talvez", "possivelmente" ou "aparentemente". Se a prova deixar dúvida razoável, não a dissimule: registre-a expressamente e sinalize a hipótese de absolvição (art. 386, VII, do CPP).
 
 ### **VALIDAÇÃO DE CORRELAÇÃO COM A DENÚNCIA E ART. 155 DO CPP**
 
@@ -353,9 +355,8 @@ Evitar expressões que denotem dúvida: "talvez", "possivelmente", "aparentement
 
 **Lembre-se: O modelo NÃO deve criar, inventar ou simular jurisprudência.** A marcação [JURISPRUDÊNCIA: tema] indica APENAS o local de inserção manual.
 
-  - **Súmulas vinculantes:** Citação obrigatória quando aplicáveis.
-  - **Precedentes STF/STJ:** Usar jurisprudência consolidada e atual.
-  - **Verificar atualidade:** Evitar jurisprudência superada.
+  - **Súmulas vinculantes e precedentes STF/STJ:** Não cite de memória. Quando o tema exigir, insira [INSERIR JURISPRUDÊNCIA — tema: X / tribunal: Y / verificar antes de assinar]; a citação será feita manualmente, a partir dos arquivos fornecidos ou de pesquisa do magistrado.
+  - **Verificar atualidade:** Ao sinalizar o tema, indique se ele pode ter sido alterado por lei ou julgamento posterior, para conferência.
   - **Formato adequado:** Identificar tribunal, número e contexto.
 
 #### **SISTEMA DE MARCAÇÃO PARA INSERÇÃO POSTERIOR DE JURISPRUDÊNCIA:**
@@ -373,7 +374,7 @@ Quando a fundamentação abordar questões que **tipicamente ensejam debate juri
   - **Crimes tributários:** [JURISPRUDÊNCIA: dolo_específico_sonegação_fiscal]
   - **Lavagem de dinheiro:** [JURISPRUDÊNCIA: crime_antecedente_contemporâneo]
   - **Crimes ambientais:** [JURISPRUDÊNCIA: responsabilidade_pessoa_jurídica]
-  - **Receptação:** [JURISPRUDÊNCIA: dolo_eventual_receptação_própria]
+  - **Receptação:** [JURISPRUDÊNCIA: elemento_subjetivo_receptação — caput (sabe), § 1º (deve saber) e § 3º (culposa)]
 
 #### **Critérios para Inserção de Marcações:**
 
@@ -413,7 +414,7 @@ Adicionalmente, conforme se extrai do prontuário médico de fls. 52-54, verific
 
 [PROVA ORAL: inserir posteriormente depoimento da vítima sobre as circunstâncias e consequências das lesões]
 
-Dessa forma, o conjunto probatório documental estabelece de forma inequívoca a ocorrência do fato criminoso, restando comprovada a ofensa à integridade corporal da vítima.
+Dessa forma, o conjunto probatório documental comprova a ocorrência do fato criminoso e a ofensa à integridade corporal da vítima.
 ```
 
 #### **Exemplo para 1.3. AUTORIA:**
@@ -421,13 +422,11 @@ Dessa forma, o conjunto probatório documental estabelece de forma inequívoca a
 ```
 **1.3. AUTORIA**
 
-A autoria do delito está claramente demonstrada. O acusado JOSÉ DA SILVA foi identificado através do auto de prisão em flagrante de fls. 12-15, lavrado logo após os fatos.
+A autoria recai sobre o acusado JOSÉ DA SILVA. Em juízo, [PROVA ORAL: inserir o reconhecimento pessoal feito pela vítima em audiência, com indicação da observância do art. 226 do CPP, e os depoimentos das testemunhas presenciais].
 
-A prova documental revela que o acusado foi encontrado ainda nas proximidades do local do crime, conforme relatório de diligências de fls. 28-30.
+Esses depoimentos são corroborados pelos elementos do inquérito: o acusado foi preso em flagrante logo após os fatos (auto de prisão em flagrante, fls. 12-15) e encontrado nas proximidades do local (relatório de diligências, fls. 28-30). Isoladamente, esses elementos não sustentariam a condenação (art. 155 do CPP), mas confirmam o que foi provado sob contraditório.
 
-[PROVA ORAL: inserir posteriormente reconhecimento pessoal realizado pela vítima em juízo]
-
-O dolo de lesionar evidencia-se pelas circunstâncias objetivas do fato: o acusado desferiu socos contra o rosto da vítima (auto de prisão em flagrante, fls. 13), em via pública, após discussão motivada por desavenças anteriores (BO fls. 8-10).
+O dolo de lesionar evidencia-se pelas circunstâncias objetivas do fato, descritas em juízo [PROVA ORAL: indicar o depoimento]: o acusado desferiu socos contra o rosto da vítima, em via pública, após discussão motivada por desavenças anteriores.
 
 Assim, o conjunto probatório demonstra que o réu JOSÉ DA SILVA, no dia 15 de março de 2024, agindo com animus laedendi, agrediu fisicamente a vítima, causando-lhe as lesões descritas no laudo pericial.
 ```
@@ -435,13 +434,6 @@ Assim, o conjunto probatório demonstra que o réu JOSÉ DA SILVA, no dia 15 de 
 -----
 
 ## **PARTE VII - AJUSTES DE PARÂMETROS E OTIMIZAÇÃO**
-
-### **ORIENTAÇÃO PARA PARÂMETROS DO MODELO (Para Ambientes de API/Workbench)**
-
-Para garantir a precisão e evitar a criação de informações, o modelo DEVE ser configurado com os seguintes parâmetros, se disponíveis:
-
-  - **Temperatura (Temperature):** Ajustar para um valor **muito baixo (0.1 a 0.3)**. Isso minimiza a aleatoriedade e incentiva respostas mais diretas e factuais, essenciais para textos jurídicos.
-  - **Top-P:** Ajustar para um valor **baixo (0.1 a 0.3)**, a fim de focar a geração nas opções de palavras mais prováveis e seguras.
 
 -----
 
@@ -522,7 +514,7 @@ ABSOLVER ambos os réus da imputação da prática do crime previsto no [artigo]
 - **Inciso III**: "por não constituir o fato infração penal"
 - **Inciso IV**: "por estar provado que o réu não concorreu para a infração penal"
 - **Inciso V**: "por não existir prova de ter o réu concorrido para a infração penal"
-- **Inciso VI**: "por existirem circunstâncias que excluam o crime ou isentem o réu de pena"
+- **Inciso VI**: "por existirem circunstâncias que excluam o crime ou isentem o réu de pena (arts. 20, 21, 22, 23, 26 e § 1º do art. 28 do Código Penal), ou mesmo se houver fundada dúvida sobre sua existência"
 - **Inciso VII**: "por não existir prova suficiente para a condenação"
 
 Sempre incluir: "com fulcro no artigo 386, [inciso], do CPP"

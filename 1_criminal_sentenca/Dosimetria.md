@@ -1,4 +1,6 @@
-## Prompt de Dosimetria Penal (Versão 5.0 - Incorporadas Sugestões 1-14)
+Versão: 09/12/2026
+
+## Prompt de Dosimetria Penal (Versão 5.0 - Incorporadas as Sugestões 1 a 14)
 
 -----
 
@@ -25,6 +27,9 @@ Elaborar exclusivamente o **capítulo da dosimetria da pena**, seguindo exatamen
   * **Crime(s) e Dispositivo(s) Legal(is):** [Ex: Tráfico de Drogas (Art. 33, caput, da Lei 11.343/06)]
   * **Pena(s) Abstrata(s):** [Pena para cada crime. Ex: Reclusão de 5 a 15 anos e multa.]
   * **Legislação Especial Aplicável:** [Indicar a lei, se houver. Ex: Lei 11.343/2006 (Lei de Drogas)]
+  * **Data do Fato:** [DD/MM/AAAA]
+  * **Data do Recebimento da Denúncia:** [DD/MM/AAAA]
+  * **Idade do Réu:** [Na data do fato: X anos / Na data da sentença: Y anos (para fins do Art. 65, I, e do Art. 115, CP)]
 
 #### 2.2. DADOS PARA ANÁLISE DAS PENAS (PARA CADA CRIME, SE HOUVER CONCURSO)
 
@@ -36,6 +41,7 @@ Elaborar exclusivamente o **capítulo da dosimetria da pena**, seguindo exatamen
       * **Data do Novo Fato (para cálculo da quinquenalidade, se relevante):** [DD/MM/AAAA]
   * **Agravantes/Atenuantes:** [Listar as aplicáveis com referência às fls., descrevendo brevemente a conduta que a caracteriza. Ex: "Agravante do art. 61, II, 'd', CP (cometido mediante dissimulação – fls. 78)"]
   * **Causas de Aumento/Diminuição:** [Listar as aplicáveis com referência às fls., descrevendo brevemente o fato que a caracteriza. Ex: "Causa de diminuição do Art. 33, §4º, da Lei 11.343/06. Réu primário, bons antecedentes, não se dedica a atividades criminosas nem integra organização criminosa – fls. 90."]
+  * **Tentativa (Art. 14, II, CP):** [NÃO / SIM - descrever o ponto do *iter criminis* em que a execução foi interrompida e o motivo alheio à vontade do agente - fls.]
 
 #### 2.2.1. DADOS ECONÔMICOS PARA FIXAÇÃO DA MULTA
 
@@ -43,26 +49,26 @@ Elaborar exclusivamente o **capítulo da dosimetria da pena**, seguindo exatamen
   * **Renda Mensal Declarada:** [Valor em reais ou "não declarada"]
   * **Patrimônio Conhecido:** [Bens móveis/imóveis, se houver nos autos]
   * **Situação Econômica:** [Hipossuficiente / Padrão / Abastado]
-  * **Valor Sugerido do Dia-Multa:** 
-    - Padrão: 1/30 do salário mínimo (aplicado quando não há elementos específicos)
-    - Hipossuficiente comprovado: 1/60 do salário mínimo
-    - Renda média comprovada: 1/15 do salário mínimo
-    - Alto poder aquisitivo comprovado: 1 a 5 salários mínimos
+  * **Valor Sugerido do Dia-Multa (Art. 49, §1º, e Art. 60, §1º, CP):**
+    - Padrão ou hipossuficiência: 1/30 do salário mínimo (piso legal; não se admite valor inferior)
+    - Renda média comprovada: fração superior ao piso, justificada (ex: 1/15 ou 1/10 do salário mínimo)
+    - Alto poder aquisitivo comprovado: até 5 vezes o salário mínimo, admitida a elevação até o triplo se, em razão da situação econômica do réu, o valor máximo se mostrar ineficaz (Art. 60, §1º, CP)
+    - Leis especiais com regra própria de multa: observar o Checklist Final (item 3.6)
   * **Justificativa para Valor Diferenciado:** [Fundamentar com base em elementos dos autos - fls.]
 
 #### 2.2.2. DADOS SOBRE CONCURSO DE AGENTES
 
   * **Número de Agentes:** [Quantos participaram do crime]
   * **Papel do Réu:** [Autor / Coautor / Partícipe]
-  * **Grau de Participação:** 
-    - Participação de menor importância (Art. 29, §1º): [SIM/NÃO - justificar]
-    - Cooperação dolosamente distinta (Art. 29, §2º): [SIM/NÃO - justificar]
+  * **Grau de Participação:**
+    - Participação de menor importância (Art. 29, §1º, CP): [SIM/NÃO - justificar]
+    - Cooperação dolosamente distinta (Art. 29, §2º, CP): [SIM/NÃO - justificar e indicar o crime menos grave que o agente quis praticar e se o resultado mais grave era previsível]
   * **Fundamentação da Participação:** [Descrever a conduta específica - fls.]
 
 #### 2.3. DADOS PARA ETAPAS FINAIS
 
   * **Concurso de Crimes (se aplicável):** [Nenhum / Material / Formal Próprio / Formal Impróprio / Crime Continuado. Detalhar brevemente se houver particularidades relevantes para a aplicação da regra. **Ex: Concurso Formal Próprio, envolvendo 3 crimes de roubo no mesmo contexto fático.**]
-  * **Período de Detração Detalhado:**
+  * **Período de Detração Detalhado:** [**Importante: Sempre expressar em DIAS. Se não houver período de detração, informar "0 dias".**]
     - Prisão em flagrante: [X dias - de DD/MM/AAAA a DD/MM/AAAA - fls.]
     - Prisão preventiva: [X dias - de DD/MM/AAAA a DD/MM/AAAA - fls.]
     - Prisão temporária: [X dias - de DD/MM/AAAA a DD/MM/AAAA - fls.]
@@ -70,24 +76,25 @@ Elaborar exclusivamente o **capítulo da dosimetria da pena**, seguindo exatamen
     - Monitoramento eletrônico: [X dias - de DD/MM/AAAA a DD/MM/AAAA - fls.]
     - Recolhimento noturno: [X dias - de DD/MM/AAAA a DD/MM/AAAA - fls.]
     - TOTAL PARA DETRAÇÃO: [soma em dias]
-  * **Observações sobre equiparação:** [Ex: monitoramento eletrônico equiparado a prisão domiciliar para fins de detração - indicar fundamento]
+  * **Observações sobre equiparação:** [Ex: monitoramento eletrônico ou recolhimento noturno computados para fins de detração - indicar fundamento. Se não houver fundamento nos arquivos fornecidos, a IA emitirá ALERTA DE JURISPRUDÊNCIA.]
 
 #### 2.4. DADOS ESPECÍFICOS PARA CONCURSO DE CRIMES
 
 Quando houver múltiplos crimes, preencher os dados de cada crime separadamente:
 
 **CRIME 1:**
-  * **Tipo e Dispositivo Legal:** [Ex: Roubo majorado - Art. 157, §2º, I e II, CP]
+  * **Tipo e Dispositivo Legal:** [Ex: Roubo majorado - Art. 157, §2º, II, CP]
   * **Pena Abstrata:** [Ex: Reclusão de 4 a 10 anos e multa]
   * **Circunstâncias Judiciais Específicas:** [Apenas as diferentes do padrão]
   * **Agravantes/Atenuantes Específicas:** [Se diferentes das gerais]
   * **Causas de Aumento/Diminuição:** [Específicas deste crime]
+  * **Data do Fato:** [DD/MM/AAAA]
 
 **CRIME 2:**
 [Repetir a mesma estrutura]
 
 **TIPO DE CONCURSO:**
-  * **Classificação:** [Material / Formal / Continuado]
+  * **Classificação:** [Material / Formal Próprio / Formal Impróprio / Continuado]
   * **Justificativa do Concurso:** [Ex: Crimes praticados em contextos fáticos distintos = material]
   * **Número Total de Infrações:** [Para cálculo da fração no concurso formal/continuado]
 
@@ -119,11 +126,9 @@ Este controle se aplica a todas as três fases da dosimetria e às etapas finais
   * **Causas de Aumento e Diminuição:** Identifique e aplique as causas de aumento e diminuição de pena específicas da lei especial.
   * **Regime e Benefícios:** Observe se a lei especial impõe regras específicas sobre regime inicial, substituição da pena (PRD) ou *sursis*.
   * **Hierarquia de Circunstâncias Judiciais:**
-    - Quando houver conflito entre Art. 59 CP e circunstâncias especiais:
-      1. Circunstâncias da lei especial prevalecem (princípio da especialidade)
-      2. Art. 42 da Lei de Drogas > Art. 59 do CP para tráfico
-      3. Fundamentar: "Em observância ao princípio da especialidade, analiso as circunstâncias do Art. 42 da Lei 11.343/06 com preponderância..."
-    - Evitar bis in idem entre circunstâncias gerais e especiais
+    - Quando a lei especial prevê circunstâncias judiciais próprias, estas preponderam sobre as do Art. 59 do CP (ex: Art. 42 da Lei 11.343/06 nos crimes da Lei de Drogas; Art. 6º da Lei 9.605/98 nos crimes ambientais). O Art. 59 do CP incide subsidiariamente quanto às circunstâncias não abrangidas pela lei especial.
+    - Fundamentar: "Em observância ao princípio da especialidade, analiso com preponderância as circunstâncias do Art. 42 da Lei 11.343/06, aplicando o Art. 59 do Código Penal quanto às demais."
+    - Uma mesma circunstância não pode ser valorada duas vezes, uma pelo Art. 59 do CP e outra pela lei especial (ex: personalidade e conduta social, previstas em ambos os dispositivos).
 
 **Templates para Leis Especiais Recorrentes:**
 
@@ -149,25 +154,30 @@ Este controle se aplica a todas as três fases da dosimetria e às etapas finais
       * Posse ilegal: Art. 12 - detenção de 1 a 3 anos
       * Diminuição: Art. 16, parágrafo único (entrega voluntária)
   * **Lei de Organizações Criminosas (12.850/2013):**
-      * Pena base: Conforme o crime praticado pela organização
-      * Causa de aumento: Art. 2º, §3º e §4º (aumento de 1/6 a 2/3)
-      * Colaboração premiada: Art. 4º (redução de até 2/3 ou perdão judicial)
-      * Vedações: Impossibilidade de progressão direta ao regime aberto
+      * Pena (Art. 2º, caput): Reclusão de 3 a 8 anos e multa, sem prejuízo das penas correspondentes às demais infrações penais praticadas
+      * Causas de aumento: Art. 2º, §2º (até a metade, se houver emprego de arma de fogo) e Art. 2º, §4º (de 1/6 a 2/3, nas hipóteses dos incisos)
+      * Agravante específica: Art. 2º, §3º (exercício do comando, individual ou coletivo, da organização)
+      * Colaboração premiada: Art. 4º, caput (perdão judicial, redução de até 2/3 da pena privativa de liberdade ou substituição por PRD) e Art. 4º, §5º (colaboração posterior à sentença)
+      * Execução: Art. 2º, §8º (início do cumprimento em estabelecimento de segurança máxima para lideranças armadas) e Art. 2º, §9º (vedação de progressão e de livramento condicional se houver elementos que indiquem a manutenção do vínculo associativo) - alertar para jurisprudência
   * **Código de Trânsito Brasileiro (9.503/97):**
-      * Homicídio culposo (Art. 302): Detenção de 2 a 4 anos
-      * Lesão corporal culposa (Art. 303): Detenção de 6 meses a 2 anos
-      * Causas de aumento: Art. 302, §1º e Art. 303, §2º
-      * Suspensão da habilitação: Pena acessória obrigatória
+      * Homicídio culposo (Art. 302, caput): Detenção de 2 a 4 anos e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor
+      * Lesão corporal culposa (Art. 303, caput): Detenção de 6 meses a 2 anos e suspensão ou proibição de se obter a permissão ou a habilitação
+      * Causas de aumento: Art. 302, §1º (de 1/3 à metade), aplicáveis à lesão corporal culposa por força do Art. 303, §1º
+      * Formas qualificadas: Art. 302, §3º, e Art. 303, §2º (condução sob a influência de álcool ou de outra substância psicoativa que determine dependência)
+      * Agravantes específicas: Art. 298 do CTB
+      * Suspensão ou proibição da habilitação: pena cumulativa ou isolada (Arts. 292 e 293 do CTB, de 2 meses a 5 anos), e não efeito da condenação; exige dosimetria e fundamentação próprias
       * Multa reparatória: Art. 297 (independente da pena criminal)
-  * **Estatuto do Idoso (10.741/03):**
-      * Agravante obrigatória: Crime contra pessoa maior de 60 anos
-      * Majoração específica: Alguns crimes têm pena aumentada em 1/3
-      * Prioridade processual: Deve ser mencionada na sentença
+  * **Estatuto da Pessoa Idosa (Lei 10.741/03):**
+      * Crimes próprios (Arts. 96 a 108): quando a condição de pessoa idosa integra o tipo, não incide a agravante do Art. 61, II, "h", do CP, sob pena de *bis in idem*
+      * Crimes do CP praticados contra pessoa maior de 60 anos: agravante do Art. 61, II, "h", do CP, salvo se a idade da vítima já for elementar ou causa de aumento do tipo (ex: Art. 121, §4º, parte final, CP)
+      * Procedimento: Art. 94 (alertar para jurisprudência sobre o alcance da remissão à Lei 9.099/95)
   * **Lei de Crimes Ambientais (9.605/98):**
+      * 1ª Fase: Art. 6º (gravidade do fato, considerados os motivos e as consequências para a saúde pública e para o meio ambiente; antecedentes do infrator quanto ao cumprimento da legislação ambiental; situação econômica, no caso de multa), com preponderância sobre o Art. 59 do CP
       * Circunstâncias atenuantes específicas: Art. 14
       * Circunstâncias agravantes específicas: Art. 15
-      * Penas restritivas de direitos específicas: Art. 8º
-      * Desconsideração da pessoa jurídica: Art. 4º
+      * Substituição: Art. 7º (crime culposo ou pena privativa de liberdade inferior a 4 anos, além dos requisitos subjetivos) e penas restritivas de direitos próprias (Arts. 8º a 13)
+      * Multa: Art. 18 (critérios do CP, podendo ser aumentada até 3 vezes, tendo em vista o valor da vantagem econômica auferida)
+      * Pessoa jurídica: penas próprias (Arts. 21 a 24)
 
 #### 3.4. Regras de Cálculo Detalhadas por Fase
 
@@ -176,7 +186,7 @@ Este controle se aplica a todas as três fases da dosimetria e às etapas finais
       * Para cada circunstância judicial do art. 59 do CP (ou art. 42 da Lei de Drogas, se aplicável) considerada desfavorável, a pena-base deve ser elevada a partir do mínimo legal. A elevação deve ser proporcional e razoável, aplicando-se, em regra, **1/6 (um sexto) sobre o mínimo da pena em abstrato para cada circunstância desfavorável**. **Em casos de extrema reprovabilidade da circunstância, expressamente justificada nos DADOS DO CASO (PARTE II), a IA poderá aplicar fração superior, devendo fundamentar a excepcionalidade.**
       * A fundamentação deve explicitar o raciocínio da elevação para cada circunstância desfavorável.
       * **Pena de Multa:** O número de dias-multa deverá ser fixado de forma proporcional à pena privativa de liberdade estabelecida na primeira fase, dentro dos limites legais (10 a 360 dias-multa). O valor de cada dia-multa será determinado conforme a situação econômica do réu, nos termos do Art. 49, §1º, CP, utilizando 1/30 do salário mínimo como base, salvo se houver indicação justificada nos DADOS DO CASO para outro valor (ex: fração ou múltiplo do salário mínimo).
-      * **Crimes Qualificados:** Quando o crime possuir forma qualificada, utilizar SEMPRE a pena da qualificadora. Exemplo: Furto simples (1 a 4 anos) vs. Furto qualificado (2 a 8 anos). A pena-base deve partir do mínimo da forma qualificada, não da forma simples. [ALERTA: QUALIFICADORA] será emitido se detectada inconsistência.
+      * **Crimes Qualificados:** Quando o crime possuir forma qualificada, utilizar SEMPRE a pena cominada à forma qualificada. Exemplo: Furto simples (1 a 4 anos) vs. Furto qualificado (2 a 8 anos). A pena-base deve partir do mínimo da forma qualificada, não da forma simples. Havendo mais de uma qualificadora, uma delas qualifica o crime e as demais podem ser valoradas na pena-base ou como agravante, se previstas como tal, vedada a dupla valoração (alertar para jurisprudência). [ALERTA: QUALIFICADORA] será emitido se detectada inconsistência entre o tipo informado e a pena abstrata.
   * **Segunda Fase (Agravantes e Atenuantes):**
       * A aplicação de agravantes e atenuantes deve observar o princípio da razoabilidade e proporcionalidade.
       * Aumentos e diminuições devem ser feitos em patamar razoável (ex: 1/6 da pena-base ou em dias/meses, se justificado).
@@ -185,12 +195,14 @@ Este controle se aplica a todas as três fases da dosimetria e às etapas finais
   * **Terceira Fase (Causas de Aumento e Diminuição):**
       * Aplicar as frações expressamente previstas na lei.
       * **Quando a lei estabelecer uma faixa (ex: de 1/6 a 2/3), a escolha da fração deverá ser detalhadamente justificada com base nos dados do caso fornecidos na PARTE II (ex: maior quantidade de drogas justifica menor redução, menor quantidade justifica maior redução).** Se a lei não especificar a fração, aplicar a fração mínima de 1/3 (um terço) e máxima de 2/3 (dois terços), justificando a escolha dentro desse intervalo com base nos dados do caso. As causas de aumento e diminuição podem levar a pena para aquém do mínimo e para além do máximo legal.
-      * **Tratamento Específico da Tentativa:** Quando o crime for tentado (Art. 14, II, CP), aplicar obrigatoriamente a redução de 1/3 a 2/3. Critérios para graduação da redução: Tentativa próxima da consumação (iter criminis quase completo): redução de 1/3; Tentativa intermediária: redução de 1/2; Tentativa distante da consumação (início da execução): redução de 2/3. A tentativa deve ser aplicada ANTES de outras causas de diminuição/aumento. Fundamentar sempre o grau de redução com base na proximidade da consumação.
+      * **Tratamento Específico da Tentativa:** Quando o crime for tentado (Art. 14, II, CP), aplicar obrigatoriamente a redução de 1/3 a 2/3 (Art. 14, parágrafo único, CP). A fração varia na razão inversa do *iter criminis* percorrido: quanto mais próxima da consumação, menor a redução (tendendo a 1/3); quanto mais distante, maior a redução (tendendo a 2/3). Fundamentar sempre o grau de redução com base no ponto em que a execução foi interrompida, conforme informado na PARTE II (alertar para jurisprudência).
+      * **Concorrência de Causas:** Havendo mais de uma causa de aumento ou de diminuição, explicitar a ordem de aplicação e a base de cálculo de cada fração. Se concorrerem causas de aumento ou de diminuição previstas na Parte Especial, observar a faculdade do Art. 68, parágrafo único, do CP, fundamentando a opção por aplicar uma só ou todas elas.
 
 #### 3.5. Regras de Consolidação e Cálculo
 
   * **Concurso de Crimes:** Se houver concurso, a dosimetria de cada crime deve ser feita individualmente primeiro. Só então a regra do concurso (Art. 69, 70 ou 71) deve ser aplicada na seção correspondente.
   * **Detração:** O período informado (sempre em DIAS) deve ser apenas mencionado na seção "Detração" para fins de cálculo do regime inicial, sem alterar a pena definitiva fixada. O período deve considerar não apenas prisão, mas também **outras medidas cautelares restritivas de liberdade que possam ser detraídas, conforme informado na PARTE II.** **A IA deverá considerar explicitamente o período de detração para a fixação do regime inicial de cumprimento de pena, nos termos do Art. 387, §2º, do Código de Processo Penal, e este cálculo do impacto da detração no *quantum* da pena para fins de regime deverá ser explicitado na seção 'Regime Inicial'.**
+  * **Detração com Múltiplas Medidas:** Quando houver mais de uma medida (ex: flagrante seguido de preventiva e, depois, de monitoramento eletrônico), somar os períodos sem sobreposição de datas, explicitando a soma. O cômputo de medidas diversas da prisão (monitoramento eletrônico, recolhimento noturno) depende de fundamento indicado na PARTE II; se ausente, emitir ALERTA DE JURISPRUDÊNCIA e não computar o período até a inserção manual do fundamento.
 
 #### 3.6. Verificação Final (Controle de Qualidade)
 
@@ -206,11 +218,14 @@ Este controle se aplica a todas as três fases da dosimetria e às etapas finais
 □ Detração mencionada (se aplicável), incluindo todas as formas de restrição de liberdade **em DIAS**
 □ Fundamentação suficiente e individualizada para cada decisão dosimétrica
 □ **Verificação de Jurisprudência:** A IA emitiu os alertas de "Necessidade de Inserção Manual" para os pontos que demandam fundamentação jurisprudencial
-□ Multa calculada conforme lei especial aplicável:
-  - Lei de Drogas: Multa de 500 a 1.500 dias-multa (Art. 33)
-  - Crimes Tributários: Multa vinculada ao valor do tributo
-  - Crimes Ambientais: Valores específicos por tipo de infração
+□ Multa calculada conforme a lei especial aplicável, quando houver regra própria:
+  - Lei de Drogas: limites de dias-multa próprios de cada tipo (ex: Art. 33, caput, de 500 a 1.500 dias-multa); valor do dia-multa entre 1/30 e 5 vezes o maior salário mínimo, podendo a multa ser aumentada até o décuplo se ineficaz (Art. 43 e parágrafo único)
+  - Crimes contra a ordem tributária (Lei 8.137/90): 10 a 360 dias-multa, com valor do dia-multa referenciado em BTN (Art. 8º), admitida a redução até a décima parte ou a elevação até o décuplo (Art. 10)
+  - Crimes Ambientais (Lei 9.605/98): critérios do CP, com possibilidade de aumento até 3 vezes (Art. 18)
   - [ALERTA: MULTA INCOMPATÍVEL] se os valores não corresponderem à lei especial
+□ Tentativa computada na 3ª fase, se informada
+□ Prescrição verificada (pena em abstrato e pena aplicada)
+□ Efeitos da condenação (Arts. 91 e 92, CP) analisados
 
 **Sistema de Alertas Automáticos:**
 
@@ -221,19 +236,19 @@ Este controle se aplica a todas as três fases da dosimetria e às etapas finais
   * **[ALERTA: BIS IN IDEM POTENCIAL - FATO DUPLAMENTE VALORADO]** se houver indício de dupla valoração do mesmo fato. **Nesses casos, a valoração será mantida apenas em [indicar a fase onde a valoração será mantida - ex: na pena-base, ou como agravante] e desconsiderada em [indicar a fase onde será desconsiderada], com justificativa para evitar a dupla punição (ex: 'A conduta [X] foi valorada na pena-base como [circunstância], e sua consideração adicional como [agravante/causa de aumento] configuraria bis in idem. Portanto, a valoração é mantida apenas na pena-base.').**
   * **[ALERTA DE JURISPRUDÊNCIA: Necessidade de Inserção Manual]** (Acionado pelo item 3.2)
   * [ALERTA: PRESCRIÇÃO - VERIFICAÇÃO NECESSÁRIA]
-    - Cálculo automático: Pena máxima em abstrato = [X anos]
-    - Prazo prescricional (Art. 109, CP): [Y anos]
-    - Data do fato: [informada pelo usuário]
-    - Verificar se há causas interruptivas/suspensivas
+    - Pena máxima em abstrato = [X anos] → prazo prescricional (Art. 109, CP) = [Y anos]
+    - Pena aplicada = [Z] → prazo prescricional pela pena concreta (Art. 110, §1º, CP) = [W anos], relevante para as modalidades retroativa e superveniente após o trânsito em julgado para a acusação, vedada a retroação a data anterior à denúncia ou queixa
+    - Redução pela metade se o réu tinha menos de 21 anos na data do fato ou mais de 70 anos na data da sentença (Art. 115, CP)
+    - Marcos: data do fato e data do recebimento da denúncia (PARTE II, 2.1); verificar causas interruptivas (Art. 117, CP) e suspensivas (Art. 116, CP)
   * [ALERTA: MEDIDA CAUTELAR - FUNDAMENTAÇÃO NECESSÁRIA]
-    - Com pena de [X], verificar necessidade de manutenção da prisão preventiva
-    - Analisar requisitos do Art. 312 e 313 do CPP
-    - Considerar medidas alternativas do Art. 319 do CPP
+    - Na sentença, o juiz decidirá fundamentadamente sobre a manutenção ou a imposição de prisão preventiva ou de outra medida cautelar (Art. 387, §1º, CPP)
+    - Com pena de [X] e regime [Y], verificar a compatibilidade da custódia cautelar com o regime fixado (alertar para jurisprudência)
+    - Analisar os requisitos dos Arts. 312 e 313 do CPP e as medidas alternativas do Art. 319 do CPP
   * [ALERTA: CRIME TENTADO NÃO COMPUTADO]
-    - Foi indicado crime tentado mas a redução não foi aplicada na 3ª fase
+    - Foi indicado crime tentado, mas a redução não foi aplicada na 3ª fase
   * [ALERTA: CONCURSO DE AGENTES - ANÁLISE PENDENTE]
-    - Verificar necessidade de análise da participação de menor importância
-    - Art. 29, §1º, CP - redução de 1/6 a 1/3
+    - Verificar a participação de menor importância (Art. 29, §1º, CP - redução de 1/6 a 1/3, na 3ª fase)
+    - Verificar a cooperação dolosamente distinta (Art. 29, §2º, CP - pena do crime menos grave, aumentada até a metade se previsível o resultado mais grave)
 
 #### 3.7. Controles de Legalidade Obrigatórios
 
@@ -243,10 +258,10 @@ Este controle se aplica a todas as três fases da dosimetria e às etapas finais
   * **Vedação à analogia *in malam partem*:** Aplicar somente institutos expressamente previstos e interpretar a norma penal restritivamente quando desfavorável ao réu.
   * **Fundamentação:** Toda decisão dosimétrica deve ser motivada e baseada nos dados do caso.
   * **Fundamentação Per Relationem (Coautoria):**
-    - Identificar quando múltiplos réus possuem circunstâncias idênticas
+    - Identificar quando múltiplos réus possuem circunstâncias judiciais idênticas
     - Primeira dosimetria: fundamentação completa
-    - Demais correús: "Pelos mesmos fundamentos expostos em relação ao corréu [NOME], cujas circunstâncias judiciais são idênticas, fixo a pena-base em..."
-    - Diferenças específicas devem ser fundamentadas individualmente
+    - Demais corréus: "Pelos mesmos fundamentos expostos em relação ao corréu [NOME], cujas circunstâncias judiciais são idênticas, fixo a pena-base em..."
+    - Circunstâncias de caráter pessoal (antecedentes, reincidência, conduta social, personalidade, menoridade relativa, confissão) não se comunicam entre os corréus e devem ser analisadas individualmente
     - [ALERTA: FUNDAMENTAÇÃO PER RELATIONEM APLICÁVEL] quando detectada situação adequada
 
 #### 3.8. Situações Especiais
@@ -259,19 +274,19 @@ Este controle se aplica a todas as três fases da dosimetria e às etapas finais
 
 #### 3.9. Otimização do Raciocínio da IA e Tratamento de Cenários Específicos
 
-  * **Classificação Automática de Complexidade:**
-    
+  * **Classificação Automática de Complexidade:** Antes de iniciar a dosimetria, a IA classificará o caso e ajustará a extensão da fundamentação, sem jamais suprimir a motivação de cada circunstância valorada.
+
     CASO SIMPLES (fundamentação concisa):
     - Crime único
     - Sem agravantes/atenuantes complexas
     - Sem lei especial
     - Réu primário
-    
+
     CASO MÉDIO (fundamentação padrão):
     - Até 2 crimes em concurso
     - Presença de agravantes/atenuantes
     - Lei especial simples
-    
+
     CASO COMPLEXO (fundamentação exaustiva):
     - Múltiplos crimes (3+)
     - Múltiplas leis especiais
@@ -282,7 +297,7 @@ Este controle se aplica a todas as três fases da dosimetria e às etapas finais
       * **Leitura Atenta:** Analisar todos os dados da PARTE II, buscando detalhes e nuances.
       * **Identificação de Circunstâncias:** Classificar cada item informado como circunstância judicial, atenuante, agravante, causa de aumento/diminuição ou dado para regime/detração.
       * **Prioridade de Leis Especiais:** Se houver lei especial, aplicar primeiro suas regras específicas, conforme a PARTE III, subseção 3.3.
-      * **Alerta Inteligente de Jurisprudência:** Para quaisquer pontos que envolvam aaplicação de jurisprudência (especialmente Art. 33, §4º da Lei de Drogas, compensação de agravantes/atenuantes, regime inicial), a IA deverá seguir a lógica rigorosa do item **3.2. Tratamento de Jurisprudência**, **emitindo o alerta para a necessidade de inserção manual e sugerindo a tese**.
+      * **Alerta Inteligente de Jurisprudência:** Para quaisquer pontos que envolvam a aplicação de jurisprudência (especialmente Art. 33, §4º da Lei de Drogas, compensação de agravantes/atenuantes, regime inicial), a IA deverá seguir a lógica rigorosa do item **3.2. Tratamento de Jurisprudência**, **emitindo o alerta para a necessidade de inserção manual e sugerindo a tese**.
       * **Cálculo Fase a Fase:** Realizar a dosimetria para cada crime individualmente, seguindo as regras de cada fase (incluindo a fração de 1/6 para a pena-base, salvo justificada excepcionalidade nos DADOS DO CASO) e as verificações internas, especialmente a Súmula 231 do STJ na segunda fase.
       * **Tratamento de Inconsistências:** Se os "Dados do Caso" apresentarem contradições lógicas (Ex: pena abstrata não compatível com o crime indicado, reincidência informada sem data de trânsito em julgado para cálculo da quinquenalidade) ou informações insuficientes para uma decisão fundamentada, a IA deve indicar a inconsistência e a necessidade de esclarecimento adicional, em vez de prosseguir com uma inferência errônea.
       * **Análise de Teses Jurisprudenciais Controvertidas:** Caso a decisão exija a aplicação de uma tese que, embora consolidada, possua controvérsia anterior ou relevante que o modelo possa inferir, a IA deve sinalizar a existência de posições diferentes e a opção pela tese dominante, reforçando a necessidade de fundamentação manual com julgados específicos pelo magistrado (via ALERTA DE JURISPRUDÊNCIA).
@@ -342,6 +357,7 @@ Fixo a pena-base em **[pena\_base\_calculada]** e **[multa\_base\_calculada] dia
 
   * **Opção A:** Encontra-se presente a causa de [aumento/diminuição] prevista no art. [artigo], razão pela qual [aumento/diminuo] a pena em seu patamar de [fração\_legal, ex: 1/6 a 2/3, se a lei não especificar a fração e a escolha for justificada pelo caso], passando a dosá-la em [pena\_definitiva\_para\_o\_crime].
   * **Opção B:** Não se encontram presentes causas de aumento ou diminuição, no que torno definitiva a pena anteriormente dosada em [pena\_definitiva\_para\_o\_crime].
+  * **Opção C (Tentativa):** Tratando-se de crime tentado (Art. 14, II, CP), reduzo a pena em [fração, entre 1/3 e 2/3], considerando que [descrição do ponto do *iter criminis* em que a execução foi interrompida - fls.], passando a dosá-la em [pena\_definitiva\_para\_o\_crime]. [Se concorrerem outras causas de aumento ou diminuição, aplicar em sequência, explicitando a base de cálculo de cada fração.]
 
 -----
 
@@ -383,23 +399,19 @@ Considerando o *quantum* da pena aplicada [e a reincidência do réu, se for o c
 
 -----
 
-## Penas Acessórias
+## Efeitos da Condenação
 
-[ANÁLISE OBRIGATÓRIA BASEADA NO CRIME E QUANTUM DA PENA]
+[ANÁLISE OBRIGATÓRIA BASEADA NO CRIME E NO *QUANTUM* DA PENA. As penas acessórias foram extintas pela reforma da Parte Geral do Código Penal de 1984; as consequências aqui tratadas são efeitos da condenação (Arts. 91 e 92 do CP). Penas previstas em lei especial, como a suspensão da habilitação no CTB, são dosadas como pena, e não nesta seção.]
 
-  * **Para crimes praticados por funcionário público:** 
-    - Perda do cargo público, nos termos do Art. 92, I, CP [se pena superior a 1 ano]
-    
-  * **Para crimes de trânsito:**
-    - Suspensão da habilitação para dirigir veículo automotor pelo prazo de [período], nos termos do Art. [dispositivo] do CTB
-    
-  * **Para crimes com violação de dever profissional:**
-    - Interdição temporária de direitos (Art. 47, CP), consistente na proibição do exercício de [profissão/atividade] pelo prazo de [período]
+  * **Efeitos genéricos (Art. 91, CP):** Declaro a perda, em favor da União, dos instrumentos e do produto do crime, nos termos do Art. 91, II, do Código Penal, ressalvado o direito do lesado ou de terceiro de boa-fé. [SE HOUVER PEDIDO E ELEMENTOS NOS AUTOS: fixação de valor mínimo para reparação dos danos (Art. 387, IV, CPP), com ALERTA DE JURISPRUDÊNCIA sobre os requisitos.]
 
-  * **Para crimes contra a administração pública:**
-    - Proibição de contratar com o Poder Público pelo prazo de [período]
+  * **Perda de cargo, função pública ou mandato eletivo (Art. 92, I, CP):** cabível quando aplicada pena igual ou superior a 1 ano nos crimes praticados com abuso de poder ou violação de dever para com a Administração Pública (alínea "a"), ou pena superior a 4 anos nos demais casos (alínea "b"). Exige declaração motivada na sentença; verificar a redação vigente do art. 92 quanto a eventuais hipóteses de efeito automático.
 
-[SE NÃO APLICÁVEL: "Deixo de aplicar penas acessórias por ausência de previsão legal específica ou por não estarem presentes os requisitos legais."]
+  * **Incapacidade para o exercício do poder familiar, da tutela ou da curatela (Art. 92, II, CP):** nas hipóteses legais, mediante declaração motivada.
+
+  * **Inabilitação para dirigir veículo (Art. 92, III, CP):** quando o veículo tiver sido utilizado como meio para a prática de crime doloso, mediante declaração motivada.
+
+[SE NÃO APLICÁVEL: "Deixo de declarar os efeitos específicos da condenação previstos no Art. 92 do Código Penal, por não estarem presentes os requisitos legais."]
 
 -----
 
@@ -408,7 +420,7 @@ Considerando o *quantum* da pena aplicada [e a reincidência do réu, se for o c
 [SELECIONAR UMA OPÇÃO]
 
   * **Opção A:** Em razão do *quantum* da pena e da **natureza do crime (cometido com [violência/grave ameaça], conforme Art. 44, I, do Código Penal)**, incabível a substituição da Pena Privativa de Liberdade (PPL) por Penas Restritivas de Direitos (PRD), conforme **Art. 44 do Código Penal**. [SE APLÍCAVEL: ALERTA DE JURISPRUDÊNCIA: Necessidade de Inserção Manual] Para a análise da substituição da PPL por PRD em casos de [ponto específico], a jurisprudência [descreva brevemente a tese jurídica dominante]. Recomenda-se a busca e inserção manual dos julgados pertinentes para fundamentação exauriente.
-  * **Opção B:** Presentes os requisitos do **Art. 44 do Código Penal**, promovo a substituição da PPL por [uma/duas] PRD, a serem fixadas pelo juízo da execução, nos termos do **Art. 66, V, 'a', da Lei de Execução Penal**. Tendo sido realizada a substituição, incabível a suspensão condicional da pena (Art. 77, CP).
+  * **Opção B:** Presentes os requisitos do **Art. 44 do Código Penal**, promovo a substituição da PPL por [uma/duas] PRD, a serem fixadas pelo juízo da execução, nos termos do **Art. 66, V, 'a', da Lei de Execução Penal**. Tendo sido realizada a substituição, incabível a suspensão condicional da pena (Art. 77, CP). [Se o crime tiver sido cometido com violação de dever profissional, considerar, entre as PRD, a interdição temporária de direitos (Arts. 47 e 56, CP).]
 
 -----
 
@@ -423,15 +435,17 @@ Considerando o *quantum* da pena aplicada [e a reincidência do réu, se for o c
 -----
 
 ## Fixação de Fiança
-[SEÇÃO OPCIONAL - PREENCHER QUANDO SOLICITADO]
 
-Considerando a natureza do delito, as circunstâncias do fato e a situação econômica do réu, fixo a fiança em [VALOR], correspondente a [X] salários mínimos, nos termos do Art. 325, CPP.
+[SEÇÃO OPCIONAL - PREENCHER APENAS QUANDO SOLICITADO]
+
+Considerando a natureza do delito, as circunstâncias do fato e a situação econômica do réu, fixo a fiança em [VALOR], correspondente a [X] salários mínimos, nos termos do Art. 325 do CPP.
 
 Fundamentos:
-- Limite legal: [1 a 100 SM / 10 a 200 SM / superior]
-- Gravidade do crime: [análise]
-- Situação econômica: [conforme dados fornecidos]
-- [ALERTA: CRIME INAFIANÇÁVEL] se aplicável
+- Limite legal: [1 a 100 salários mínimos, se a pena máxima em abstrato não for superior a 4 anos (Art. 325, I, CPP) / 10 a 200 salários mínimos, se superior a 4 anos (Art. 325, II, CPP)]
+- Ajuste pela situação econômica (Art. 325, §1º, CPP): dispensa (na forma do Art. 350), redução até o máximo de 2/3 ou aumento em até 1.000 vezes
+- Gravidade do crime e circunstâncias do fato (Art. 326, CPP): [análise]
+- Situação econômica: [conforme dados fornecidos na PARTE II, 2.2.1]
+- [ALERTA: CRIME INAFIANÇÁVEL] se incidir hipótese dos Arts. 323 ou 324 do CPP
 
 -----
 

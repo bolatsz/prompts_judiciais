@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 ### **Prompt Mestre para Geração de Minuta de Sentença de Júri (Versão Otimizada)**
 
 #### **Parte 1: Instruções e Dados para Geração da Minuta**
@@ -55,13 +57,13 @@ Atue como um assistente jurídico especializado em Direito Processual Penal bras
     * ( ) Sim ( ) Não
     * **Fração de Redução (se tentativa):** ( ) 1/3 ( ) 1/2 ( ) 2/3
     * **[JURISPRUDÊNCIA STJ - ITER CRIMINIS: Inserir fundamentação. GATILHO STJ: A fração de redução (1/3 a 2/3) deve ser inversamente proporcional à proximidade da consumação. Ex: atos iniciais = 2/3; atos muito próximos da consumação = 1/3].**
-* **Causas de Aumento (art. 121, § 2º-A, CP):**
+* **Causas de Aumento do Homicídio (art. 121, §§ 2º-B, 4º e 6º, do CP):**
     * ( ) Não há
-    * ( ) Feminicídio (inciso I) - aumento de 1/3 a 1/2
-    * ( ) Menor de 14 ou maior de 60 anos (inciso II) - aumento de 1/3 a 1/2
-    * ( ) Pessoa com deficiência (inciso III) - aumento de 1/3 a 1/2
-    * ( ) Presença de descendente ou ascendente (inciso IV) - aumento de 1/3 a 1/2
+    * ( ) `[Especificar o parágrafo e a hipótese legal]`
     * **Fração de aumento escolhida:** `[Especificar e fundamentar]`
+* **[GATILHO: FEMINICÍDIO]:**
+    * Fato praticado a partir de 09/10/2024: crime autônomo do art. 121-A do CP (Lei 14.994/2024), pena de 20 a 40 anos, com as causas de aumento de 1/3 até a metade do § 2º do art. 121-A.
+    * Fato anterior a 09/10/2024: art. 121, § 2º, VI, c/c § 2º-A, do CP, com as causas de aumento do § 7º, na redação vigente à época dos fatos (irretroatividade da lei penal mais gravosa).
 * **Circunstâncias Judiciais (Art. 59, CP):**
     * **Culpabilidade:**
         * ( ) Normal à espécie

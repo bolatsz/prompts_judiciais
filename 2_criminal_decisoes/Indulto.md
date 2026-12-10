@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 ## PROMPT COMPLETO PARA ANÁLISE DE ELEGIBILIDADE AO INDULTO E ELABORAÇÃO DE SENTENÇA - VERSÃO ATUALIZADA
 
 ### SISTEMA DE ANÁLISE DE ELEGIBILIDADE AO INDULTO
@@ -154,7 +156,7 @@ Analisando os autos, verifico que o sentenciado preenche os requisitos legais:
 **Jurisprudência Aplicável:**
 [Campo para inserção de jurisprudência relevante, se houver]
 
-Presentes todos os requisitos, a declaração de extinção da punibilidade é medida que se impõe.
+Presentes todos os requisitos, impõe-se a declaração de extinção da punibilidade.
 
 **III - DISPOSITIVO**
 
@@ -196,7 +198,7 @@ A Defesa requereu a concessão do benefício (fls. XX).
 
 **II - FUNDAMENTAÇÃO**
 
-O indulto é regulado pelo Decreto nº 12.338/2024, exigindo o preenchimento cumulativo de requisitos. No caso em tela, o benefício não pode ser concedido, pois o sentenciado não preenche o(s) seguinte(s) requisito(s):
+O indulto é regulado pelo Decreto nº 12.338/2024, exigindo o preenchimento cumulativo de requisitos. No caso, o benefício não pode ser concedido, pois o sentenciado não preenche o(s) seguinte(s) requisito(s):
 
 **• [Requisito Não Cumprido]:**
    - **Critério Exigido pelo Decreto:** [Descrever requisito]
@@ -208,7 +210,7 @@ O indulto é regulado pelo Decreto nº 12.338/2024, exigindo o preenchimento cum
 **Jurisprudência Aplicável:**
 [Campo para inserção de jurisprudência relevante, se houver]
 
-Ausente requisito legal indispensável, o indeferimento é medida de rigor.
+Ausente requisito legal indispensável, impõe-se o indeferimento.
 
 **III - DISPOSITIVO**
 

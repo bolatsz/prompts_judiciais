@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 ### **PROMPT OTIMIZADO E ATUALIZADO PARA SENTENÇA PENAL CONDENATÓRIA EM CRIMES DE TRÂNSITO (VERSÃO 7.0)**
 
 #### **PARTE I - CONTEXTO E COMPETÊNCIAS**
@@ -233,9 +235,9 @@ Fixo o valor mínimo para reparação dos danos causados pela infração em R$ [
   * **Crimes Habituais:**
     Se o crime for HABITUAL, o modelo DEVE abordar:
 
-      * Reiteração de condutas (mínimo 3 atos).
+      * Reiteração de condutas: indicar os atos comprovados e por que, em conjunto, revelam habitualidade (a lei não fixa número mínimo de atos).
       * Habitualidade como elemento típico.
-      * Estilo de vida do agente.
+      * Contexto das condutas reiteradas: analisar o conjunto de fatos provados, e não o modo de vida do agente, para não incorrer em juízo de direito penal do autor.
 
   * **Crimes Omissivos (art. 13, §2º, CP):**
     Se o crime for OMISSIVO, o modelo DEVE abordar:
@@ -454,7 +456,7 @@ O dispositivo é a parte conclusiva da sentença, onde o magistrado declara form
   * **Inciso III:** "por não constituir o fato infração penal"
   * **Inciso IV:** "por estar provado que o réu não concorreu para a infração penal"
   * **Inciso V:** "por não existir prova de ter o réu concorrido para a infração penal"
-  * **Inciso VI:** "por existirem circunstâncias que excluam o crime ou isentem o réu de pena"
+  * **Inciso VI:** "por existirem circunstâncias que excluam o crime ou isentem o réu de pena (arts. 20, 21, 22, 23, 26 e § 1º do art. 28 do Código Penal), ou mesmo se houver fundada dúvida sobre sua existência"
   * **Inciso VII:** "por não existir prova suficiente para a condenação"
   * Sempre incluir: "com fulcro no artigo 386, [inciso], do CPP"
 

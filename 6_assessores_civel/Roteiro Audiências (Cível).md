@@ -1,7 +1,11 @@
+Versão: 09/12/2026
+
 # MODELO DE MINUTA PARA AUDIÊNCIA CÍVEL
 
 **Finalidade:** Material de consulta para o(a) Magistrado(a).  
 **Princípio Reitor:** Objetividade e fidelidade aos autos.
+
+**REGRA DE LACUNAS:** Preencha cada campo exclusivamente com o que constar dos autos fornecidos. Se a informação não constar, escreva [NÃO CONSTA DOS AUTOS]; não presuma, não complete com dados genéricos e não cite jurisprudência de memória.
 
 **DIRETRIZ DE PROCESSAMENTO**: Ao processar o texto fornecido, ignore e remova automaticamente:
 
@@ -24,7 +28,7 @@ Mantenha apenas o conteúdo textual relevante, sem as marcações de referência
 ### CONTROLE DE PRAZOS CRÍTICOS
 * **Prescrição:** [Data limite] - [Intercorrente/Principal]
 * **Decadência:** [Data limite] - [Matéria]
-* **Perempção:** [Data limite] - [3ª extinção sem resolução do mérito]
+* **Perempção (art. 486, § 3º):** [Verificar se o autor deu causa, por 3 (três) vezes, à extinção por abandono (art. 485, III); em caso positivo, nova ação com o mesmo objeto é vedada]
 * **Preclusão Temporal:** [Atos processuais pendentes com prazo fatal]
 * **Suspensão do Processo:** [Período] - [Motivo]
 
@@ -96,7 +100,10 @@ Segundo a petição inicial (fls. [nº]), protocolada em [data], o(a) autor(a) a
 * **Cumprimento:** [Integral/Parcial/Descumprida] - Auto fls. [nº]
 
 **TUTELA CAUTELAR:**
-* **Tipo:** [Arresto/Sequestro/Produção antecipada de provas]
+* **Tipo (art. 301):** [Arresto/Sequestro/Arrolamento de bens/Registro de protesto contra alienação de bem/Outra medida idônea]
+
+**PRODUÇÃO ANTECIPADA DE PROVAS (arts. 381 a 383):**
+* **Objeto e decisão:** [Descrever] - [Data]
 * **Decisão:** [Data] - Status: [Vigente/Revogada/Substituída]
 
 ---
@@ -193,7 +200,7 @@ Segundo a petição inicial (fls. [nº]), protocolada em [data], o(a) autor(a) a
 5. **Interpretação Contratual:** [Cláusulas controvertidas]
 
 ### QUESTÕES FÁTICO-PROBATÓRIAS
-* **Suficiência Probatória:** [Matérias com prova robusta/deficiente]
+* **Suficiência Probatória:** [Matérias com prova suficiente/deficiente]
 * **Ônus da Prova:** [Cumprido/Descumprido por cada parte]
 * **Presunções:** [Legais/Judiciais aplicáveis]
 * **Valoração:** [Conflitos entre provas]
@@ -219,10 +226,10 @@ Segundo a petição inicial (fls. [nº]), protocolada em [data], o(a) autor(a) a
 4. **Penhora:** [Bens/Valores] - Auto fls. [nº]
 5. **Avaliação:** R$ [valor] - [Aceita/Impugnada]
 6. **Embargos/Impugnação:** [Opostos em] - [Julgados/Pendentes]
-7. **Hasta Pública:** [Designada para/Realizada] - Resultado: [Arrematação/Negativa]
+7. **Leilão:** [Designado para/Realizado] - Resultado: [Arrematação/Negativa]
 
 ### CONSTRIÇÕES PATRIMONIAIS
-* **BACENJUD:** [Bloqueio de R$] - [Data]
+* **SISBAJUD:** [Bloqueio de R$] - [Data]
 * **RENAJUD:** [Veículos] - [Restrição/Remoção]
 * **INFOJUD:** [Consulta realizada] - [Bens localizados]
 * **CRI:** [Imóveis] - [Penhora averbada]
@@ -247,9 +254,9 @@ Segundo a petição inicial (fls. [nº]), protocolada em [data], o(a) autor(a) a
 ### B. FAZENDA PÚBLICA
 
 **PRERROGATIVAS PROCESSUAIS:**
-* **Prazos Diferenciados:** [Dobro/Quádruplo]
+* **Prazos Diferenciados:** [Dobro (arts. 180, 183, 186 e 229 do CPC)]
 * **Intimação Pessoal:** [PGE/PGM/AGU]
-* **Reexame Necessário:** [Aplicável/Valor inferior ao limite]
+* **Remessa Necessária (art. 496 do CPC):** [Aplicável/Valor inferior ao limite]
 * **Honorários:** [Fixados conforme art. 85, §3º CPC]
 
 **TUTELA PROVISÓRIA:**
@@ -265,7 +272,7 @@ Segundo a petição inicial (fls. [nº]), protocolada em [data], o(a) autor(a) a
 * **Audiência Una:** [Conciliação e Instrução]
 * **Provas:** [Simplificadas/Limite de 3 testemunhas]
 * **Sentença:** [Dispensado relatório]
-* **Recursos:** [Apenas Recurso Inominado]
+* **Recursos:** [Recurso inominado (art. 41 da Lei 9.099/95) e embargos de declaração (art. 48)]
 * **Custas:** [Isenção em 1º grau]
 
 ### D. AÇÕES POSSESSÓRIAS

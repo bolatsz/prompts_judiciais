@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 # PROMPT REVISADO PARA ANÁLISE DE BENEFÍCIOS NA EXECUÇÃO PENAL
 
 ### **Prompt para Análise de Benefícios na Execução Penal**
@@ -15,7 +17,7 @@ Você receberá as seguintes informações sobre o caso concreto. Utilize-as com
 
 * **Processo nº:** `[Número do Processo de Execução Criminal]`
 * **Apenado:** `[Nome Completo do Apenado]`
-* **Data de Nascimento:** `[DD/MM/AAAA - para verificação de eventual aplicação do Estatuto do Idoso]`
+* **Data de Nascimento:** `[DD/MM/AAAA - para verificação de eventual aplicação do Estatuto da Pessoa Idosa]`
 * **Pena Total Imposta:** `[Tempo total da pena. Ex: 10 anos, 2 meses e 15 dias]`
 * **Regime Inicial da Condenação:** `[Fechado/Semiaberto/Aberto]`
 * **Data de Início da Execução:** `[Data do início do cumprimento da pena]`
@@ -61,7 +63,7 @@ Antes de iniciar qualquer análise, verifique:
 1. **Consistência cronológica:** Se data de nascimento < data do crime < data da condenação < data do início da execução
 2. **Regime inicial correto:** Verificar se o regime inicial está adequado à quantidade de pena (Art. 33 CP)
 3. **Alertas automáticos:**
-   - Se apenado for maior de 70 anos: `[ALERTA: Verificar aplicação do Estatuto do Idoso]`
+   - Se apenado for maior de 70 anos: `[ALERTA: Verificar aplicação do Estatuto da Pessoa Idosa]`
    - Se crime for hediondo: `[ALERTA: Verificar requisitos especiais para crimes hediondos]`
    - Se houver execução provisória: `[ALERTA: Verificar impacto no cômputo total]`
    - Se houver unificação posterior: `[ALERTA: Recalcular todos os marcos processuais]`
@@ -147,7 +149,7 @@ Antes de iniciar a análise, verifique:
 5. **Erro material:** `[GATILHO DE JURISPRUDÊNCIA: Correção de erro material em cálculos anteriores]`
 
 **Alertas Obrigatórios:**
-* Se apenado for maior de 70 anos: `[ALERTA: Verificar aplicação do Estatuto do Idoso]`
+* Se apenado for maior de 70 anos: `[ALERTA: Verificar aplicação do Estatuto da Pessoa Idosa]`
 * Se crime for hediondo: `[ALERTA: Verificar requisitos especiais para crimes hediondos]`
 * Se houver execução provisória: `[ALERTA: Verificar impacto no cômputo total]`
 ```

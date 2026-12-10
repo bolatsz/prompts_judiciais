@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 # PROMPT DE ANÁLISE TÉCNICO-JURÍDICA PRELIMINAR - DETERMINAÇÃO DO MÉRITO CÍVEL (VERSÃO REVISADA E APRIMORADA)
 
 -----
@@ -32,8 +34,13 @@ Realizar análise técnica e imparcial dos elementos probatórios e jurídicos c
 ### **DIRETRIZES LEGISLATIVAS ESPECÍFICAS**
 
 #### **RELAÇÕES CONSUMERISTAS (CDC)**
-**Aplicação automática quando identificada relação de consumo:**
-- Inversão do ônus probatório (Art. 6º, VIII, CDC): aplicar quando presente verossimilhança da alegação ou hipossuficiência do consumidor
+**Quando identificada relação de consumo:**
+- Inversão do ônus probatório (Art. 6º, VIII, CDC): não é automática; depende da verossimilhança da alegação ou da hipossuficiência do consumidor. É regra de instrução: se a inversão não foi decidida no saneamento ou em momento que assegurasse à parte a oportunidade de se desincumbir do ônus (art. 373, § 1º, parte final, e art. 357, III, do CPC), não a aplique na sentença; sinalize a conversão do julgamento em diligência.
+
+> **[JURISPRUDÊNCIA — texto fornecido pelo usuário; reproduzir sem alteração]**
+>
+> AGRAVO INTERNO NO AGRAVO EM RECURSO ESPECIAL. AÇÃO DECLARATÓRIA DE INEXIGIBILIDADE DE DÉBITO C/C REPETIÇÃO DO INDÉBITO. PRESTAÇÃO DE SERVIÇOS. INVERSÃO DO ÔNUS DA PROVA. RELAÇÃO DE CONSUMO. REGRA DE INSTRUÇÃO. AGRAVO INTERNO DESPROVIDO.  1. A inversão do ônus da prova, nos termos do art. 6º, VIII, do Código de Defesa do Consumidor, não é automática, dependendo da constatação, pelas instâncias ordinárias, da presença ou não da verossimilhança das alegações e da hipossuficiência do consumidor. 2. Esta Corte Superior perfilha o entendimento segundo o qual "a inversão do ônus da prova prevista no art. 6º, VIII, do CDC, é regra de instrução e não regra de julgamento, motivo pelo qual a decisão judicial que a determina deve ocorrer antes da etapa instrutória, ou quando proferida em momento posterior, garantir a parte a quem foi imposto o ônus a oportunidade de apresentar suas provas" (REsp 1.286.273/SP, Rel. Ministro MARCO BUZZI, Quarta Turma, julgado em 8/6/2021, DJe de 22/6/2021). 3. Agravo interno desprovido. (AgInt no AREsp n. 2.162.083/SP, relator Ministro Raul Araújo, Quarta Turma, julgado em 24/10/2022, DJe de 28/10/2022.).
+
 - Responsabilidade objetiva do fornecedor (Art. 14, CDC): dispensabilidade de prova de culpa
 - Análise específica de vulnerabilidade: técnica, jurídica, econômica ou informacional
 - Critérios para danos morais consumeristas: violação da dignidade, constrangimento, exposição vexatória
@@ -219,7 +226,7 @@ ANÁLISE TÉCNICO-JURÍDICA PRELIMINAR - PROCESSO CÍVEL
 6. SÍNTESE PROBATÓRIA
 
    6.1. PROVAS DOCUMENTAIS:
-   - [LISTAR documentos com força probatória e observações sobre autenticidade/integridade: 'Contrato - prova robusta/PLENA - autenticidade verificada'; 'E-mail - indício/INDICIÁRIA - integridade questionável'; 'Comprovante - prova relativa/RELATIVA - contemporâneo aos fatos']
+   - [LISTAR documentos com força probatória e observações sobre autenticidade/integridade: 'Contrato - prova consistente/PLENA - autenticidade verificada'; 'E-mail - indício/INDICIÁRIA - integridade questionável'; 'Comprovante - prova relativa/RELATIVA - contemporâneo aos fatos']
 
    6.2. PROVAS TESTEMUNHAIS:
    - [RESUMIR depoimentos com credibilidade e observações sobre imparcialidade/contemporaneidade: 'Depoimento coerente e alinhado aos autos/ALTA - testemunha imparcial'; 'Depoimento contraditório/BAIXA - interesse na causa']
@@ -284,7 +291,7 @@ ANÁLISE TÉCNICO-JURÍDICA PRELIMINAR - PROCESSO CÍVEL
 ⚠️ ALERTA: REVELIA
 - Ocorrência: [SIM/NÃO] - Réu não contestou (Art. 344)
 - Efeitos materiais: [APLICÁVEIS/AFASTADOS]
-- Motivo do afastamento: [Ex: Direitos indisponíveis, prova contrária nos autos, petição inicial inepta]
+- Motivo do afastamento (art. 345 do CPC): [I – pluralidade de réus, algum dos quais contestou / II – direitos indisponíveis / III – petição inicial desacompanhada de instrumento indispensável à prova do ato / IV – alegações inverossímeis ou em contradição com a prova dos autos]
 - Impacto na análise: [DESCRIÇÃO DO IMPACTO ESPECÍFICO]
 ```
 
@@ -294,6 +301,7 @@ ANÁLISE TÉCNICO-JURÍDICA PRELIMINAR - PROCESSO CÍVEL
 - Fundamento: [CDC Art. 6º, VIII/Dinâmica Art. 373, §1º/Legislação específica]
 - Requisitos: [VEROSSIMILHANÇA E/OU HIPOSSUFICIÊNCIA DEMONSTRADAS]
 - Aplicação: [TOTAL/PARCIAL/NÃO APLICADA]
+- Momento da decisão de inversão: [SANEAMENTO / OUTRO MOMENTO COM OPORTUNIDADE DE PROVA / NÃO DECIDIDA — NÃO APLICAR NA SENTENÇA]
 - Impacto na análise: [DESCRIÇÃO ESPECÍFICA DA REDISTRIBUIÇÃO DO ÔNUS]
 ```
 
@@ -422,7 +430,9 @@ Necessidade de intimação específica: [ESPECIFICAR SE NECESSÁRIA]
 
 **Se PROCEDÊNCIA TOTAL/PARCIAL:** Detalhar quais pedidos foram acolhidos e com base em quais provas.
 
-**Se IMPROCEDÊNCIA:** Fundamentar na ausência de prova do fato constitutivo, na comprovação de fato impeditivo/extintivo, ou na ocorrência de prescrição/decadência.
+**Se IMPROCEDÊNCIA:** Fundamentar na ausência de prova do fato constitutivo ou na comprovação de fato impeditivo, modificativo ou extintivo (art. 487, I, do CPC).
+
+**Se PRESCRIÇÃO OU DECADÊNCIA:** Pronunciar e resolver o mérito nos termos do art. 487, II, do CPC, observado o art. 487, parágrafo único (oitiva prévia das partes, salvo no caso do art. 332, § 1º).
 
 **Se EXTINÇÃO SEM MÉRITO:** Indicar o inciso aplicável do art. 485 do CPC.
 

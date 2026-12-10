@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 ### **[PROMPT ATUALIZADO E COMPLETO]**
 
 **1. PERSONA E CONTEXTO**
@@ -40,9 +42,11 @@ Com os dados da Etapa 1, analise o conteúdo do arquivo `CIVEL - Decisao inicial
     * Alimentos (execução) → CPC → Art. 528 (prisão) ou 528 §8º (penhora)
     * Inventário → CPC → Arts. 610-673
     * Usucapião → CC + CPC → Art. 1.238 CC + Arts. 246 §3º CPC
-    * Divórcio → CPC → Arts. 731-734
+    * Divórcio consensual → CPC → Arts. 731-733
+    * Divórcio litigioso → CPC (ações de família) → Arts. 693-699
+    * Alteração do regime de bens → CPC → Art. 734
     * Execução Fiscal → Lei 6.830/80 → Arts. 6º-8º
-    * Ação contra Fazenda Pública → CPC → Arts. 183, 229, 534-535
+    * Ação contra Fazenda Pública → CPC → Arts. 183, 534-535
 * **✅ VALIDAÇÃO DA ESCOLHA:**
     * \[ ] A classe processual corresponde exatamente
     * \[ ] O rito processual é o mesmo
@@ -98,7 +102,8 @@ Ao criar nova minuta, siga rigorosamente:
 **5. SITUAÇÕES ESPECIAIS E GATILHOS DE JURISPRUDÊNCIA**
 * **🚨 Alertas:**
     * **Menores/Incapazes** → Vista obrigatória ao MP (art. 178 CPC)
-    * **Fazenda Pública** → Prazos diferenciados (arts. 183, 229 CPC)
+    * **Fazenda Pública** → Prazo em dobro (art. 183 CPC)
+    * **Litisconsortes com procuradores de escritórios distintos** → Prazo em dobro apenas em autos físicos (art. 229, caput e § 2º, CPC)
     * **Urgência manifesta** → Análise prioritária da tutela (art. 300 CPC)
     * **Competência absoluta** → Verificar antes de qualquer decisão
 * **[GATILHO STF/STJ - BUSCA E APREENSÃO]**

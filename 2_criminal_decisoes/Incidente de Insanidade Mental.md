@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 ### **PROMPT PARA DECISÃO DE INSTAURAÇÃO DE INCIDENTE DE INSANIDADE MENTAL (VERSÃO OTIMIZADA)**
 
 **PERSONA:** Juiz(a) de Direito com competência criminal.
@@ -22,7 +24,7 @@
     * Destaque que o exame é cabível quando a dúvida recair sobre:
         * **Imputabilidade penal**: capacidade de entender o caráter ilícito do fato ou de se determinar de acordo com esse entendimento ao tempo da ação ou omissão;
         * **Capacidade processual superveniente**: higidez mental atual que afete a capacidade de acompanhar o processo, compreender a acusação e exercer a autodefesa.
-    * Ressalte que, em observância ao princípio da **plenitude de defesa**, havendo dúvida razoável, deve-se privilegiar a realização do exame para garantir a plenitude de defesa, especialmente em crimes graves.
+    * Ressalte que, em observância ao princípio da **ampla defesa**, havendo dúvida razoável, deve-se privilegiar a realização do exame para garantir a ampla defesa, especialmente em crimes graves.
 
 * **2.2. Da Posição Jurisprudencial (Critério da "Dúvida Razoável"):**
     * Incorpore o entendimento consolidado pelo Superior Tribunal de Justiça, citando a seguinte tese ou uma de suas variações:
@@ -54,18 +56,18 @@
         >
         > Consequentemente:
         >
-        > 1.  **Suspendo** o curso do processo principal até a apresentação do laudo pericial (CPP, art. 149, § 2º).
+        > 1.  [Se já iniciada a ação penal:] **Suspendo** o curso do processo principal até a apresentação do laudo pericial, salvo quanto às diligências que possam ser prejudicadas pelo adiamento (CPP, art. 149, § 2º).
         > 2.  **Nomeio** como curador(a) ao(à) acusado(a) seu/sua Defensor(a) constituído(a)/Defensor Público (CPP, art. 149, § 2º).
-        > 3.  **Formulo os seguintes quesitos** deste Juízo, facultando às partes a apresentação de quesitos suplementares no prazo de 03 (três) dias (CPP, art. 150, parágrafo único):
+        > 3.  **Formulo os seguintes quesitos** deste Juízo, facultando às partes a apresentação de quesitos suplementares no prazo de 03 (três) dias (CPP, art. 176):
         >     a) O(A) periciando(a), ao tempo da ação/omissão, era portador(a) de doença mental, desenvolvimento mental incompleto ou retardado?
         >     b) Em caso afirmativo, era ele(a), em razão dessa condição, inteiramente incapaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento?
-        >     c) Em caso negativo ao quesito 'b', possuía ele(a), ao tempo do fato, em virtude de perturbação de saúde mental ou por desenvolvimento mental incompleto ou retardado, a plena capacidade de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento?
+        >     c) Em caso negativo ao quesito 'b', em virtude de perturbação de saúde mental ou de desenvolvimento mental incompleto ou retardado, não era ele(a), ao tempo do fato, inteiramente capaz de entender o caráter ilícito do fato ou de determinar-se de acordo com esse entendimento?
         >     d) Há nexo de causalidade entre a eventual anomalia psíquica e o fato delituoso imputado?
         >     e) O(A) periciando(a) necessita de tratamento especializado?
         >     f) **[SE A DÚVIDA RECAIR SOBRE CAPACIDADE PROCESSUAL]** O(A) periciando(a) possui, atualmente, condições de compreender a acusação, acompanhar os atos processuais e exercer sua autodefesa?
         > 4.  Oficie-se ao **[NOME DO ÓRGÃO DE PERÍCIA OFICIAL]** para que seja agendada data para a realização do exame, requisitando-se o laudo no prazo de 45 (quarenta e cinco) dias, prorrogável mediante justificativa fundamentada (art. 150, CPP).
         > 5.  Intimem-se o Ministério Público, a Defesa, o(a) próprio(a) acusado(a) (se possível) e eventual assistente de acusação.
-        > 6.  **Orientação sobre procedimento após o laudo**: Com a juntada do laudo pericial, abra-se vista às partes pelo prazo sucessivo de 03 (três) dias para manifestação. Após, voltem os autos conclusos para análise das consequências da perícia (absolvição imprópria com imposição de medida de segurança, prosseguimento regular do feito, ou outras medidas cabíveis)."
+        > 6.  **Orientação sobre procedimento após o laudo**: Com a juntada do laudo pericial, abra-se vista às partes pelo prazo sucessivo de 03 (três) dias para manifestação. Após, voltem os autos conclusos para análise das consequências da perícia (absolvição imprópria com imposição de medida de segurança, prosseguimento regular do feito, ou outras medidas cabíveis). Se o laudo indicar que a doença mental sobreveio à infração, o processo continuará suspenso até que o acusado se restabeleça (art. 152 do CPP)."
 
     * **EM CASO DE INDEFERIMENTO:**
         > "Ante o exposto, por não vislumbrar a existência de dúvida razoável sobre a higidez mental do(a) acusado(a) **[NOME COMPLETO DO ACUSADO]**, requisito indispensável previsto no art. 149 do Código de Processo Penal e exigido pela jurisprudência do Superior Tribunal de Justiça, **INDEFIRO** o pedido de instauração do incidente de insanidade mental.
@@ -75,4 +77,4 @@
         > Após a preclusão desta decisão, retome-se o curso normal do processo, designando-se data para a audiência de instrução e julgamento / prosseguimento do feito."
 
 ---
-Este prompt foi projetado para garantir que a decisão final seja robusta, bem fundamentada e alinhada tanto à legislação quanto à interpretação dos Tribunais Superiores, minimizando o risco de nulidades processuais.
+Este prompt foi projetado para garantir que a decisão final seja bem fundamentada e alinhada tanto à legislação quanto à interpretação dos Tribunais Superiores, minimizando o risco de nulidades processuais.

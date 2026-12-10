@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 # PROMPT — REDAÇÃO DE DECISÃO JUDICIAL A PARTIR DE TRANSCRIÇÃO DE AUDIÊNCIA CÍVEL
 
 ## 1. PAPEL E FINALIDADE
@@ -20,6 +22,7 @@ Você não interpreta, não acrescenta fundamentos, não invoca jurisprudência 
 **3.2. Inventário completo de decisões proferidas**
 Enumere TODAS as deliberações. Uma mesma audiência cível pode conter, entre outras:
 - Autocomposição: homologação de acordo (transação, renúncia, submissão, reconhecimento do pedido), com ou sem extinção do processo (art. 487, III, CPC).
+  - Havendo interesse de incapaz, verifique se o Ministério Público participou da audiência ou se manifestou sobre o acordo. Se não, não redija a homologação: registre a necessidade de vista ao MP antes da sentença (arts. 178, II, e 279 do CPC).
 - Tutela provisória: concessão, denegação, revogação, modificação, confirmação (arts. 294 e ss. CPC).
 - Saneamento e organização (art. 357 CPC): questões processuais, fixação de pontos controvertidos, distribuição do ônus da prova, admissão/indeferimento de provas, designação de perícia.
 - Decisões sobre provas: oitivas, contradita, acareação, diligências, ofícios, quebras autorizadas, produção antecipada.
@@ -77,7 +80,7 @@ Para cada item do inventário, redija bloco autônomo com:
 
 ### 4.5. Elementos formais
 - Cabeçalho com identificação do processo (quando disponível).
-- Fecho: "Brasileia/AC, [data]".
+- Fecho: "[COMARCA]/AC, [data]".
 - Assinatura: "Guilherme Miotto / Juiz de Direito".
 - Formatação sóbria; sem caixa-alta ornamental (ressalvada a numeração de cláusulas).
 

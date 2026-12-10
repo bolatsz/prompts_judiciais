@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 [\# PROMPT COMPLETO E ATUALIZADO PARA ANÁLISE DE EXTINÇÃO DE EXECUÇÃO FISCAL
 
 ## PERFIL
@@ -29,7 +31,7 @@ c. O valor total consolidado (item 'b') é inferior a R$ 10.000,00 (dez mil reai
 
 **2.2. Inércia Processual e Localização de Bens:**
 *Se a resposta ao item 2.1.c for "SIM", analise as seguintes condições alternativas:*
-a. **Falta de Citação:** Houve movimentação útil no processo há mais de um ano E o executado ainda não foi citado? (Analise se os últimos andamentos foram meramente burocráticos ou se representaram um esforço efetivo para a localização do devedor).
+a. **Falta de Citação:** O processo está sem movimentação útil há mais de um ano E o executado ainda não foi citado? (Analise se os últimos andamentos foram meramente burocráticos ou se representaram um esforço efetivo para a localização do devedor).
 b. **Falta de Bens Penhoráveis:** Caso o executado tenha sido citado, verifique se, no último ano, foram localizados bens passíveis de penhora.
 
 **2.3. Verificação Preliminar de Prescrição Intercorrente**
@@ -61,16 +63,17 @@ Antes de prosseguir com a análise de extinção por baixo valor, verificar:
 ### Checklist de Impedimentos à Extinção
 
   - [ ] CPF/CNPJ presente
-  - [ ] Valor superior a R$ 10.000,00
+  - [ ] Valor igual ou superior a R$ 10.000,00 na data do ajuizamento
   - [ ] Movimentação útil há menos de 1 ano
   - [ ] Bens penhoráveis localizados
   - [ ] Garantia do juízo existente
   - [ ] Embargos/exceção pendentes
   - [ ] Parcelamento ativo
   - [ ] Pedido de suspensão deferido
-  - [ ] Prescrição intercorrente não configurada
 
 *Se QUALQUER item estiver marcado, a extinção NÃO deve ocorrer*
+
+*Nota: a prescrição intercorrente não é impedimento à extinção pela Resolução 547; se configurada, é fundamento autônomo de extinção e deve ser analisada com prioridade (item 2.3).*
 
 ### Passo 4: Síntese e Minuta de Decisão
 
@@ -131,7 +134,7 @@ SENTENÇA
 
 Vistos etc.
 
-Trata-se de Execução Fiscal ajuizada por [NOME DO EXEQUENTE] em face de [NOME DO EXECUTADO(A)] para a cobrança de crédito tributário no valor original de R$ [VALOR DA EXECUÇÃO].
+Trata-se de Execução Fiscal ajuizada por [NOME DO EXEQUENTE] em face de [NOME DO EXECUTADO(A)] para a cobrança de crédito inscrito em dívida ativa [tributário/não tributário] no valor original de R$ [VALOR DA EXECUÇÃO].
 
 O processo foi submetido à análise dos critérios estabelecidos pela Resolução nº 547, de 22 de fevereiro de 2024, do Conselho Nacional de Justiça (CNJ), que instituiu medidas para otimizar o processamento das execuções fiscais, em consonância com o decidido pelo Supremo Tribunal Federal no Tema 1184 da Repercussão Geral.
 
@@ -139,7 +142,7 @@ O processo foi submetido à análise dos critérios estabelecidos pela Resoluç�
 
 A referida resolução visa conferir maior racionalidade à cobrança do crédito fiscal, evitando o prosseguimento de ações com baixa probabilidade de êxito e custo de tramitação desproporcional ao valor em execução.
 
-No caso dos autos, a extinção é medida que se impõe.
+No caso dos autos, impõe-se a extinção.
 
 [ESCOLHER E ADAPTAR O FUNDAMENTO APLICÁVEL ABAIXO]
 
@@ -218,7 +221,7 @@ A Fazenda Pública requereu fundamentadamente a suspensão do processo pelo praz
 
 [FIM DAS OPÇÕES]
 
-Dessa forma, ausente o preenchimento cumulativo dos critérios estabelecidos pela normativa do Conselho Nacional de Justiça, o prosseguimento da execução é medida que se impõe.
+Dessa forma, ausente o preenchimento cumulativo dos critérios estabelecidos pela normativa do Conselho Nacional de Justiça, impõe-se o prosseguimento da execução.
 
 Pelo exposto, INDEFIRO, por ora, a extinção do feito com base na Resolução CNJ nº 547/2024.
 

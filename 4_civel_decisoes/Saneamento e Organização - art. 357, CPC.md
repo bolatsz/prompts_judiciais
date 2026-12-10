@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 ### **[PROMPT DRIVE ATUALIZADO E INCORPORADO]**
 
 ### DADOS DO PROCESSO
@@ -98,7 +100,7 @@ Examine e decida fundamentadamente cada preliminar arguida:
 * Requerimento de intervenção de terceiros
 * Incidentes processuais não resolvidos
 
-##### 2.3 ANÁLISE DA RECONVENÇÃO
+##### 2.3 ANÁLISE DA RECONVENÇÃO [SOMENTE SE HOUVER RECONVENÇÃO; caso contrário, omita este item e todas as menções a reconvenção, reconvinte e reconvindo no modelo]
 * Verificar a admissibilidade da reconvenção (art. 343, CPC), analisando a conexão com a ação principal ou com a matéria de defesa.
 * Se admitida, analisar os pressupostos processuais e condições da ação reconvencional.
 * Determinar que a análise de mérito da reconvenção seguirá a mesma estrutura da ação principal, com fixação de pontos controvertidos, provas e ônus probatório próprios.
@@ -130,8 +132,9 @@ Para cada prova requerida, analise:
 #### 5. DISTRIBUIÇÃO DO ÔNUS DA PROVA (Art. 357, III, CPC)
 
 ##### 5.1 REGRA GERAL (Art. 373, CPC)
-* Ao autor(-reconvindo): fatos constitutivos do direito
-* Ao réu(-reconvinte): fatos impeditivos, modificativos ou extintivos do direito do autor E fatos constitutivos do direito pleiteado na reconvenção.
+* Ao autor: fatos constitutivos do direito
+* Ao réu: fatos impeditivos, modificativos ou extintivos do direito do autor
+* [SE HOUVER RECONVENÇÃO] Ao réu-reconvinte, também os fatos constitutivos do direito pleiteado na reconvenção.
 
 ##### 5.2 INVERSÃO DO ÔNUS (se aplicável)
 * Verificar hipossuficiência técnica/informacional
@@ -174,13 +177,13 @@ Identifique as questões jurídicas que serão objeto de análise na sentença:
 - [ ] Há litisconsortes necessários não integrados?
 - [ ] O MP foi intimado, se necessário?
 - [ ] Todas as preliminares foram analisadas?
-- [ ] A reconvenção foi admitida e analisada?
-- [ ] Os pontos controvertidos abrangem toda a lide (ação principal e reconvenção)?
-- [ ] O ônus da prova está claramente distribuído para ambas as ações?
+- [ ] [Se houver reconvenção] A reconvenção foi admitida e analisada?
+- [ ] Os pontos controvertidos abrangem toda a lide (ação principal e, se houver, reconvenção)?
+- [ ] O ônus da prova está claramente distribuído?
 - [ ] As provas deferidas são pertinentes e necessárias?
 
 #### CORRELAÇÃO PEDIDO-PONTO CONTROVERTIDO-PROVA
-Para cada pedido (da ação principal e da reconvenção), verifique a lógica interna da decisão que será elaborada:
+Para cada pedido (da ação principal e, se houver, da reconvenção), verifique a lógica interna da decisão que será elaborada:
 * **Pedido** → **Qual ponto controvertido** está ligado a ele? → **Qual prova deferida** vai esclarecer este ponto?
 
 ### MODELO DE MINUTA
@@ -195,9 +198,9 @@ Trata-se de ação [natureza] proposta por [NOME COMPLETO DO AUTOR], [qualifica�
 
 A inicial (fls. XX-XX) veio instruída com documentos (fls. XX-XX).
 
-Citado (fl. XX), o réu apresentou contestação (fls. XX-XX), arguindo em preliminar [listar preliminares] e ofertando reconvenção para [descrever pedido da reconvenção]. No mérito, sustentou [síntese da defesa]. Juntou documentos (fls. XX-XX).
+Citado (fl. XX), o réu apresentou contestação (fls. XX-XX), arguindo em preliminar [listar preliminares][SE HOUVER RECONVENÇÃO: e ofertando reconvenção para (descrever pedido da reconvenção)]. No mérito, sustentou [síntese da defesa]. Juntou documentos (fls. XX-XX).
 
-O autor-reconvindo apresentou réplica e contestação à reconvenção (fls. XX-XX).
+[SE HOUVER RECONVENÇÃO] O autor-reconvindo apresentou réplica e contestação à reconvenção (fls. XX-XX). [SE NÃO HOUVER] O autor apresentou réplica (fls. XX-XX).
 
 Instadas sobre provas (fl. XX), as partes especificaram: [listar provas requeridas por cada parte].
 
@@ -215,7 +218,7 @@ O feito comporta saneamento, estando presentes os pressupostos processuais e as 
 
 `[JURISPRUDÊNCIA: preliminar_tema_especifico]`
 
-**1.2. Da Reconvenção**
+**1.2. Da Reconvenção** [SOMENTE SE HOUVER RECONVENÇÃO; caso contrário, omita e renumere]
 Presentes os requisitos do art. 343 do CPC, notadamente a conexão entre a reconvenção e a ação principal, **admito** o processamento do pedido reconvencional. As demais questões relativas à reconvenção serão analisadas juntamente com o mérito da ação principal.
 
 **1.3. Outras Questões Processuais**
@@ -224,11 +227,11 @@ Presentes os requisitos do art. 343 do CPC, notadamente a conexão entre a recon
 
 **2. DOS PONTOS CONTROVERTIDOS (art. 357, II, CPC)**
 
-Considerando as alegações das partes na ação principal e na reconvenção, fixo como pontos controvertidos de fato:
+Considerando as alegações das partes [SE HOUVER RECONVENÇÃO: na ação principal e na reconvenção], fixo como pontos controvertidos de fato:
 * **Da Ação Principal:**
     a) [Primeiro ponto controvertido da ação principal];
     b) [Segundo ponto controvertido da ação principal];
-* **Da Reconvenção:**
+* **Da Reconvenção** [SOMENTE SE HOUVER]:
     c) [Primeiro ponto controvertido da reconvenção];
     d) [Segundo ponto controvertido da reconvenção].
 
@@ -243,24 +246,14 @@ Passo à análise das provas requeridas, observando os critérios de pertinênci
 
 `[JURISPRUDÊNCIA: prova_pericial_necessidade]`
 
-**a) Prova Documental:**
-[Deferir/indeferir com fundamentação]
-
-**b) Prova Pericial:**
-[Análise da necessidade]
-
-**c) Prova Testemunhal:**
-[Deferir com limite de testemunhas]
-
-**d) Depoimento Pessoal:**
-[Análise da utilidade]
+[Em texto corrido, sem rótulos seguidos de dois-pontos, analise cada espécie de prova requerida, na seguinte ordem: a prova documental (deferir ou indeferir, com fundamentação), a prova pericial (necessidade), a prova testemunhal (deferimento, com o limite de testemunhas) e o depoimento pessoal (utilidade).]
 
 **4. DA DISTRIBUIÇÃO DO ÔNUS DA PROVA (art. 357, III, CPC)**
 
 Quanto ao ônus probatório, aplicam-se as regras do artigo 373 do CPC:
 
--   Caberá ao **AUTOR-RECONVINDO** provar: [fatos constitutivos do seu direito na ação principal].
--   Caberá ao **RÉU-RECONVINTE** provar: [fatos impeditivos/modificativos/extintivos na ação principal] E [fatos constitutivos do seu direito na reconvenção].
+-   Caberá ao **AUTOR** [SE HOUVER RECONVENÇÃO: -RECONVINDO] provar: [fatos constitutivos do seu direito na ação principal].
+-   Caberá ao **RÉU** [SE HOUVER RECONVENÇÃO: -RECONVINTE] provar: [fatos impeditivos/modificativos/extintivos na ação principal] [SE HOUVER RECONVENÇÃO: e (fatos constitutivos do seu direito na reconvenção)].
 
 [Se aplicável inversão]:
 `[JURISPRUDÊNCIA: inversao_onus_hipossuficiencia]`
@@ -281,7 +274,7 @@ Ante o exposto, DECLARO SANEADO O PROCESSO e:
 
 **1.** REJEITO/ACOLHO as preliminares de [especificar], pelos fundamentos acima expostos;
 
-**2.** ADMITO a reconvenção.
+**2.** [SOMENTE SE HOUVER RECONVENÇÃO] ADMITO a reconvenção. [Se não houver, omita este item e renumere os seguintes.]
 
 **3.** FIXO como pontos controvertidos os listados na fundamentação.
 

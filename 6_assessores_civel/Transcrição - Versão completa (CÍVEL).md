@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 # PROMPT — REDAÇÃO DE DECISÃO JUDICIAL A PARTIR DE TRANSCRIÇÃO DE AUDIÊNCIA CÍVEL
 
 ## 1. PAPEL E FINALIDADE
@@ -92,7 +94,7 @@ Redação imperativa e precisa:
 
 ### 4.5. Elementos formais
 - Cabeçalho com identificação do processo (quando disponível).
-- Fecho com local e data ("Brasileia/AC, [data]").
+- Fecho com local e data ("[COMARCA]/AC, [data]").
 - Linha de assinatura: "Guilherme Miotto / Juiz de Direito".
 - Formatação sóbria: parágrafos justificados, dispositivos legais sem negrito excessivo, sem caixa-alta ornamental (ressalvada a numeração de cláusulas de acordo, quando optada essa forma).
 

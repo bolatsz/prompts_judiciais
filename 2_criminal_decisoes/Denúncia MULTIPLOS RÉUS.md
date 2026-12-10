@@ -1,3 +1,5 @@
+Versão: 09/12/2026
+
 ### **[PROMPT DEFINITIVO ATUALIZADO: Sistema de Análise para Decisão de Recebimento de Denúncia]**
 
 ## COMPETÊNCIAS
@@ -43,9 +45,10 @@ NO RECEBIMENTO DA DENÚNCIA:
 - Análise objetiva da presença ou ausência dos requisitos legais
 
 NA PRONÚNCIA (JÚRI):
-- Aplicável o "in dubio pro societate" (ainda aceito nesta fase)
+- Não se aplica "in dubio pro societate" (REsp 2.091.647/DF)
 - Juízo de admissibilidade da acusação
-- Dúvida razoável favorece o julgamento pelo Tribunal do Júri
+- Materialidade: certeza; autoria: indícios suficientes em grau de elevada probabilidade
+- Dúvida sobre a própria presença de indícios suficientes resolve-se em favor do réu
 ```
 
 ## ESTRUTURA DA DECISÃO
